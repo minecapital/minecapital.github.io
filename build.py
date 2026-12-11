@@ -75,6 +75,9 @@ def main():
     langs = list(site["languages"].keys())
     base = site["base_url"].rstrip("/")
     ma_sectors = site.get("ma_sectors") or DEFAULT_MA_SECTORS
+    # Cache-busting: a short hash of CSS+JS, appended as ?v=... so browsers reload them after each update
+    import hashlib
+    asset_v = hashlib.sha1(b"".join(p.read_bytes() for p in sorted((ROOT / "static").rglob("*")) if p.is_file())).hexdigest()[:8]
     sector_keys = [s["key"] for s in ma_sectors]
 
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape(["html"]))
@@ -148,7 +151,7 @@ def main():
         other_ma = [a for a in c["ma"] if a.get("sector") not in sector_keys]
         sector_by_key = {x["key"]: x for x in sectors}
 
-        common = dict(site=site, L=L, t=L["t"], lang=lang, langs=langs, base=base,
+        common = dict(asset_v=asset_v, site=site, L=L, t=L["t"], lang=lang, langs=langs, base=base,
                       year=dt.date.today().year, today=fmt_date(dt.date.today(), lang),
                       ma_sectors=sectors, active_sub=None, ticker=deals[:15])
 
