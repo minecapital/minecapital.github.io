@@ -1,0 +1,11 @@
+<nav class="sector-tiles" aria-label="{{ t.sectors }}">
+  {% for s in ma_sectors %}
+  {% set top = s.deals[0] if s.deals else None %}
+  <a class="tile g-{{ s.key }}{% if cur == s.key %} on{% endif %}" href="{{ s.url }}"{% if cur == s.key %} aria-current="page"{% endif %}>
+    <span class="tile-top mono"><span class="code">{{ s.code }}</span><span class="tile-chg">{{ s.articles|length }} DEAL</span></span>
+    <span class="tile-name">{{ s.label }}</span>
+    <span class="tile-bar"></span>
+    {% if top %}<span class="tile-last mono">{{ top.acquirer }} › {{ top.target }} · <b>{{ top.value }}</b></span>{% endif %}
+  </a>
+  {% endfor %}
+</nav>

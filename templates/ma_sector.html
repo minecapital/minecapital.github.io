@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block content %}
+<a class="back mono" href="/{{ lang }}/ma/">← {{ L.nav.ma }}</a>
+<header class="page-head">
+  <div class="kicker mono g-{{ sec.key }}"><span class="code">{{ sec.code }}</span>M&amp;A · {{ sec.label }}</div>
+  <h1>{{ sec.label }}</h1>
+</header>
+
+{% set cur = sec.key %}{% include "_sector_tiles.html" %}
+
+{% if sec.articles %}
+<ol class="article-list">
+  {% for a in sec.articles %}
+  <li><a href="/{{ lang }}/ma/{{ a.slug }}/">
+    <time class="mono">{{ a.date|date(lang) }}</time>
+    <div>
+      <h2>{{ a.title }}</h2>
+      <p>{{ a.summary }}</p>
+      <div class="meta mono">{{ t.by }} {{ a.author }} · {{ a.minutes }} {{ t.min_read }}{% for tag in a.tags %} · <span class="tag">{{ tag }}</span>{% endfor %}</div>
+    </div>
+  </a></li>
+  {% endfor %}
+</ol>
+{% else %}<p class="empty">{{ t.no_articles }}</p>{% endif %}
+
+{% if sec.deals %}
+<section class="panel">
+  <header class="panel-head"><h2><span class="code">TRK</span>{{ t.deal_tracker }} · {{ sec.label }}</h2></header>
+  {% set deals = sec.deals %}
+  {% include "_deal_table.html" %}
+</section>
+{% endif %}
+{% endblock %}

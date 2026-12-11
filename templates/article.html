@@ -2,8 +2,13 @@
 {% block og_type %}article{% endblock %}
 {% block content %}
 <article class="article">
+  {% if sec %}
+  <a class="back mono" href="{{ sec.url }}">← M&amp;A · {{ sec.label }}</a>
+  <div class="kicker mono g-{{ sec.key }}"><span class="code">{{ sec.code }}</span>M&amp;A · {{ sec.label }}</div>
+  {% else %}
   <a class="back mono" href="/{{ lang }}/{{ section }}/">← {{ L.nav.markets if section == 'markets' else L.nav.ma }}</a>
   <div class="kicker mono"><span class="code">{{ 'FM' if section == 'markets' else 'M&A' }}</span>{{ t.markets_wrap if section == 'markets' else t.deal_tracker }}</div>
+  {% endif %}
   <h1>{{ a.title }}</h1>
   {% if a.summary %}<p class="dek">{{ a.summary }}</p>{% endif %}
   <div class="meta mono byline">

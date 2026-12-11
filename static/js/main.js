@@ -13,16 +13,26 @@
   if (scrim) scrim.addEventListener("click", function () { toggle(false); });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") toggle(false); });
 
-  // Deal tracker: status filter
+  // Deal tracker: sector + status filters (combined)
   var table = document.getElementById("deal-table");
   if (!table) return;
   var rows = Array.prototype.slice.call(table.tBodies[0].rows);
-  document.querySelectorAll(".filters button").forEach(function (b) {
-    b.addEventListener("click", function () {
-      document.querySelectorAll(".filters button").forEach(function (x) { x.classList.remove("on"); });
-      b.classList.add("on");
-      var f = b.getAttribute("data-filter");
-      rows.forEach(function (r) { r.hidden = f !== "all" && r.getAttribute("data-status") !== f; });
+  var active = { group: "all", status: "all" };
+  function apply() {
+    rows.forEach(function (r) {
+      r.hidden = (active.group !== "all" && r.getAttribute("data-group") !== active.group) ||
+                 (active.status !== "all" && r.getAttribute("data-status") !== active.status);
+    });
+  }
+  document.querySelectorAll(".filters").forEach(function (box) {
+    var kind = box.getAttribute("data-kind") || "status";
+    box.querySelectorAll("button").forEach(function (b) {
+      b.addEventListener("click", function () {
+        box.querySelectorAll("button").forEach(function (x) { x.classList.remove("on"); });
+        b.classList.add("on");
+        active[kind] = b.getAttribute("data-filter");
+        apply();
+      });
     });
   });
 

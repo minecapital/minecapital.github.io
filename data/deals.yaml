@@ -1,80 +1,284 @@
-# M&A Deal Tracker — one entry per deal, newest first is not required (the site sorts by date).
-# SAMPLE DATA: the companies below are fictional placeholders. Replace them with real deals.
+# M&A Deal Tracker — one entry per deal (the site sorts by date).
 #
 # Fields:
 #   date:      announcement date (YYYY-MM-DD)
 #   acquirer / target: company names
+#   group:     industrial | healthcare | energy  (M&A sub-section, used by the sector filter)
 #   sector / region:   plain text, or {en: ..., it: ..., es: ...} to translate
-#   value:     enterprise value as text, e.g. "€2.4bn"
+#   value:     enterprise value as text, e.g. "€2.4bn" ("n.d." if not disclosed)
 #   multiple:  EV/EBITDA, e.g. "11.2x" (use "n.d." if not disclosed)
 #   premium:   offer premium, e.g. "28%" (or "—")
 #   advisors:  short text
 #   status:    announced | pending | closed
 #   article:   optional slug of an M&A article (content/<lang>/ma/<slug>.md)
 
-- date: 2026-12-08
-  acquirer: Alpha Industrial Group
-  target: Beta Components S.p.A.
-  sector: {en: Industrials, it: Industria, es: Industria}
-  region: {en: Italy, it: Italia, es: Italia}
-  value: "€2.4bn"
-  multiple: "11.2x"
-  premium: "28%"
-  advisors: "Bank A / Bank B"
+- date: '2026-12-09'
+  acquirer: Nexans
+  target: Viakable
+  group: industrial
+  sector:
+    en: Industrial · Cables
+    it: Industrial · Cavi
+    es: Industria · Cables
+  region:
+    en: Mexico / US
+    it: Messico / USA
+    es: México / EE. UU.
+  value: $4.4bn
+  multiple: ~11x
+  premium: —
+  advisors: n.d.
   status: announced
-  article: sample-deal-analysis
-
-- date: 2026-12-03
-  acquirer: Gamma Capital Partners
-  target: Delta Software AG
-  sector: {en: Technology, it: Tecnologia, es: Tecnología}
-  region: {en: Germany, it: Germania, es: Alemania}
-  value: "€1.1bn"
-  multiple: "18.5x"
-  premium: "35%"
-  advisors: "Bank C / Bank D"
-  status: pending
-
-- date: 2026-11-27
-  acquirer: Epsilon Energía S.A.
-  target: Zeta Renewables
-  sector: {en: Utilities, it: Utility, es: Servicios públicos}
-  region: {en: Spain, it: Spagna, es: España}
-  value: "€860m"
-  multiple: "9.4x"
-  premium: "—"
-  advisors: "Bank E / Bank F"
-  status: pending
-
-- date: 2026-11-19
-  acquirer: Eta Financial Holding
-  target: Theta Asset Management
-  sector: {en: Financials, it: Finanza, es: Finanzas}
-  region: {en: Switzerland, it: Svizzera, es: Suiza}
-  value: "CHF 640m"
-  multiple: "n.d."
-  premium: "—"
-  advisors: "Bank G / Bank H"
-  status: closed
-
-- date: 2026-11-12
-  acquirer: Iota Consumer Brands
-  target: Kappa Foods Ltda.
-  sector: {en: Consumer staples, it: Beni di consumo, es: Consumo básico}
-  region: {en: Brazil, it: Brasile, es: Brasil}
-  value: "$1.7bn"
-  multiple: "12.8x"
-  premium: "22%"
-  advisors: "Bank I / Bank J"
-  status: closed
-
-- date: 2026-11-04
-  acquirer: Lambda Healthcare plc
-  target: Mu Diagnostics
-  sector: {en: Healthcare, it: Sanità, es: Salud}
-  region: {en: United Kingdom, it: Regno Unito, es: Reino Unido}
-  value: "£950m"
-  multiple: "15.1x"
-  premium: "41%"
-  advisors: "Bank K / Bank L"
+  article: nexans-viakable
+- date: '2026-12-09'
+  acquirer: Bristol Myers Squibb
+  target: Halia Therapeutics
+  group: healthcare
+  sector:
+    en: Healthcare · Biotech
+    it: Healthcare · Biotech
+    es: Salud · Biotecnología
+  region:
+    en: United States
+    it: Stati Uniti
+    es: Estados Unidos
+  value: $1.8bn + CVR
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
   status: announced
+  article: bms-halia
+- date: '2026-12-09'
+  acquirer: The Ensign Group
+  target: Cantex (38 facilities)
+  group: healthcare
+  sector:
+    en: Healthcare · Skilled nursing
+    it: Healthcare · RSA
+    es: Salud · Residencias
+  region:
+    en: Texas, US
+    it: Texas, USA
+    es: Texas, EE. UU.
+  value: $1.06bn
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: ensign-cantex
+- date: '2026-12-08'
+  acquirer: Samsung Electronics
+  target: Modexus Solutions
+  group: industrial
+  sector:
+    en: Industrial · Cooling
+    it: Industrial · Raffreddamento
+    es: Industria · Refrigeración
+  region:
+    en: US / South Korea
+    it: USA / Corea del Sud
+    es: EE. UU. / Corea del Sur
+  value: $14.5bn
+  multiple: n.d.
+  premium: ~31%
+  advisors: n.d.
+  status: announced
+  article: samsung-modexus
+- date: '2026-12-07'
+  acquirer: Koç Holding
+  target: Güntner Group (75%)
+  group: industrial
+  sector:
+    en: Industrial · Cooling
+    it: Industrial · Raffreddamento
+    es: Industria · Refrigeración
+  region:
+    en: Germany / Turkey
+    it: Germania / Turchia
+    es: Alemania / Turquía
+  value: €1.685bn (equity)
+  multiple: n.d.
+  premium: —
+  advisors: Hogan Lovells (legal, Koç)
+  status: announced
+  article: koc-guntner
+- date: '2026-12-07'
+  acquirer: Merit Medical
+  target: Boston Scientific coil portfolio
+  group: healthcare
+  sector:
+    en: Healthcare · Medtech
+    it: Healthcare · Medtech
+    es: Salud · Tecnología médica
+  region:
+    en: United States
+    it: Stati Uniti
+    es: Estados Unidos
+  value: $750m
+  multiple: ~3.1x sales
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: merit-boston-scientific-coils
+- date: '2026-12-07'
+  acquirer: Ovintiv
+  target: CSV Midstream Solutions
+  group: energy
+  sector:
+    en: Energy · Midstream
+    it: Energy · Midstream
+    es: Energía · Midstream
+  region:
+    en: Canada
+    it: Canada
+    es: Canadá
+  value: ~$1.2bn
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: ovintiv-csv-midstream
+- date: '2026-12-07'
+  acquirer: BKV Corporation
+  target: SM Energy (Eagle Ford assets)
+  group: energy
+  sector:
+    en: Energy · Upstream
+    it: Energy · Upstream
+    es: Energía · Upstream
+  region:
+    en: Texas, US
+    it: Texas, USA
+    es: Texas, EE. UU.
+  value: $2bn
+  multiple: n.d.
+  premium: —
+  advisors: Citi (bridge, BKV)
+  status: announced
+  article: bkv-sm-energy-eagle-ford
+- date: '2026-12-03'
+  acquirer: Core & Main
+  target: Harrington Process Solutions
+  group: industrial
+  sector:
+    en: Industrial · Distribution
+    it: Industrial · Distribuzione
+    es: Industria · Distribución
+  region:
+    en: United States
+    it: Stati Uniti
+    es: Estados Unidos
+  value: $2.05bn
+  multiple: ~10.7x
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: core-main-harrington
+- date: '2026-12-03'
+  acquirer: Safran
+  target: Theon International (70.1% + MTO)
+  group: industrial
+  sector:
+    en: Industrial · Defence
+    it: Industrial · Difesa
+    es: Industria · Defensa
+  region:
+    en: France / Greece
+    it: Francia / Grecia
+    es: Francia / Grecia
+  value: ~€47/share
+  multiple: n.d.
+  premium: ~62%
+  advisors: n.d.
+  status: announced
+  article: safran-theon
+- date: '2026-12-03'
+  acquirer: Apollo Funds, CPP Investments
+  target: Capital Power
+  group: energy
+  sector:
+    en: Energy · Power
+    it: Energy · Power
+    es: Energía · Electricidad
+  region:
+    en: Canada / US
+    it: Canada / USA
+    es: Canadá / EE. UU.
+  value: ~C$21bn
+  multiple: n.d.
+  premium: 23%
+  advisors: n.d.
+  status: announced
+  article: capital-power-apollo-cpp
+- date: '2026-12-01'
+  acquirer: Shionogi
+  target: F2G
+  group: healthcare
+  sector:
+    en: Healthcare · Pharma
+    it: Healthcare · Pharma
+    es: Salud · Farmacéutica
+  region:
+    en: UK / Japan
+    it: Regno Unito / Giappone
+    es: Reino Unido / Japón
+  value: $0.8bn (up to $1.55bn)
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: shionogi-f2g
+- date: '2026-12-01'
+  acquirer: HSBC Asset Management
+  target: ib vogt Australia (>4 GW)
+  group: energy
+  sector:
+    en: Energy · Renewables
+    it: Energy · Rinnovabili
+    es: Energía · Renovables
+  region:
+    en: Australia
+    it: Australia
+    es: Australia
+  value: n.d.
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: pending
+  article: hsbc-am-ib-vogt-australia
+- date: '2026-11-30'
+  acquirer: Targa Resources
+  target: Kinetik Holdings
+  group: energy
+  sector:
+    en: Energy · Midstream
+    it: Energy · Midstream
+    es: Energía · Midstream
+  region:
+    en: United States
+    it: Stati Uniti
+    es: Estados Unidos
+  value: ~$13.3bn
+  multiple: n.d.
+  premium: —
+  advisors: Latham / V&E (legal)
+  status: announced
+  article: targa-kinetik
+- date: '2026-11-24'
+  acquirer: Sanofi
+  target: Insmed
+  group: healthcare
+  sector:
+    en: Healthcare · Pharma
+    it: Healthcare · Pharma
+    es: Salud · Farmacéutica
+  region:
+    en: US / France
+    it: USA / Francia
+    es: EE. UU. / Francia
+  value: ~$41bn (equity)
+  multiple: n.d.
+  premium: ~46%
+  advisors: n.d.
+  status: announced
+  article: sanofi-insmed

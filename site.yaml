@@ -5,6 +5,12 @@ name: "MINE CAPITAL"
 default_language: en
 show_sample_banner: true   # set to false once real articles replace the sample ones
 
+# M&A sub-sections. Each M&A article picks one with `sector:` in its header.
+ma_sectors:
+  - {key: industrial, code: IND}
+  - {key: healthcare, code: HC}
+  - {key: energy, code: NRG}
+
 languages:
   en:
     label: EN
@@ -46,6 +52,11 @@ languages:
       back: Back
       menu: Menu
       edition: Edition
+      ma_heading: "M&A by sector"
+      sectors: "Sectors"
+      sec_industrial: "Industrial"
+      sec_healthcare: "Healthcare"
+      sec_energy: "Energy"
   it:
     label: IT
     locale: it_IT
@@ -86,6 +97,11 @@ languages:
       back: Indietro
       menu: Menu
       edition: Edizione
+      ma_heading: "M&A per settore"
+      sectors: "Settori"
+      sec_industrial: "Industrial"
+      sec_healthcare: "Healthcare"
+      sec_energy: "Energy"
   es:
     label: ES
     locale: es_ES
@@ -126,3 +142,8 @@ languages:
       back: Volver
       menu: Menú
       edition: Edición
+      ma_heading: "M&A por sector"
+      sectors: "Sectores"
+      sec_industrial: "Industria"
+      sec_healthcare: "Salud"
+      sec_energy: "Energía"

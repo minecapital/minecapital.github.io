@@ -12,7 +12,7 @@ content/
     about.md              → About page
     markets/<slug>.md     → Financial Markets (Markets Wrap)
     ma/<slug>.md          → M&A deal analysis
-data/deals.yaml           → rows of the M&A Deal Tracker table
+data/deals.yaml           → rows of the M&A Deal Tracker table (`group:` = industrial | healthcare | energy)
 ```
 
 Article header:
@@ -24,6 +24,7 @@ date: 2026-12-18
 author: Marco Moretti
 summary: One or two sentences shown in lists and on Google.
 tags: [Equities, Rates]
+sector: energy        # M&A articles only: industrial | healthcare | energy
 ---
 
 Text in Markdown. Tables, lists, **bold**, links and images all work.

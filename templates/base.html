@@ -14,11 +14,11 @@
 <meta property="og:url" content="{{ base }}{{ path }}">
 <meta property="og:locale" content="{{ L.locale }}">
 <meta property="og:type" content="{% block og_type %}website{% endblock %}">
-<meta name="theme-color" content="#000000">
+<meta name="theme-color" content="#050b14">
 <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/static/css/style.css">
 </head>
 <body>
@@ -28,9 +28,10 @@
   <button class="menu-btn" aria-label="{{ t.menu }}" aria-expanded="false" aria-controls="sidebar">
     <span></span><span></span><span></span>
   </button>
-  <a class="brand" href="/{{ lang }}/"><span class="brand-mark"></span>MINE<span class="brand-thin">CAPITAL</span></a>
+  <a class="brand" href="/{{ lang }}/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>MINE<span class="brand-thin">CAPITAL</span></a>
   <span class="topbar-tag">{{ L.tagline }}</span>
   <div class="topbar-right">
+    <span class="live mono"><span class="live-dot"></span>LIVE</span>
     <time class="topbar-date mono">{{ today }}</time>
     <nav class="lang" aria-label="Language">
       {% for lg in langs %}<a href="{{ alternates[lg] }}" hreflang="{{ lg }}" lang="{{ lg }}"{% if lg == lang %} class="on" aria-current="true"{% endif %}>{{ site.languages[lg].label }}</a>{% endfor %}
@@ -38,6 +39,16 @@
   </div>
 </header>
 
+{% if ticker %}
+<div class="ticker mono" role="region" aria-label="{{ t.deal_tracker }}">
+  <div class="ticker-label">M&amp;A<span>TAPE</span></div>
+  <div class="ticker-viewport">
+    <div class="ticker-track">
+      {% for _ in range(2) %}{% for d in ticker %}<a class="tick g-{{ d.group }}" href="{{ d.article_url or ('/' ~ lang ~ '/ma/') }}"{% if loop.first and _ == 1 %} aria-hidden="true"{% endif %}><span class="tick-code">{{ {'industrial':'IND','healthcare':'HC','energy':'NRG'}.get(d.group, 'M&A') }}</span><span class="tick-name">{{ d.acquirer }} <em>›</em> {{ d.target }}</span><span class="tick-val">{{ d.value }}</span><span class="tick-arrow">▲</span></a>{% endfor %}{% endfor %}
+    </div>
+  </div>
+</div>
+{% endif %}
 {% if site.show_sample_banner %}<div class="sample-banner mono">{{ t.sample }}</div>{% endif %}
 
 <div class="shell">
@@ -47,6 +58,8 @@
       <a href="/{{ lang }}/about/" class="{% if active == 'about' %}on{% endif %}"><span class="code">ABT</span><span class="lbl">{{ L.nav.about }}</span></a>
       <a href="/{{ lang }}/markets/" class="{% if active == 'markets' %}on{% endif %}"><span class="code">FM</span><span class="lbl">{{ L.nav.markets }}</span></a>
       <a href="/{{ lang }}/ma/" class="{% if active == 'ma' %}on{% endif %}"><span class="code">M&amp;A</span><span class="lbl">{{ L.nav.ma }}</span></a>
+      {% for s in ma_sectors %}<a href="{{ s.url }}" class="sub g-{{ s.key }}{% if active_sub == s.key %} on{% endif %}"><span class="code">{{ s.code }}</span><span class="lbl">{{ s.label }}</span></a>
+      {% endfor %}
     </nav>
     <div class="side-foot">
       <p>{{ t.disclaimer }}</p>

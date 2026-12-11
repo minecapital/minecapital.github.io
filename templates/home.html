@@ -2,7 +2,7 @@
 {% block content %}
 {% if lead %}
 <section class="lead">
-  <div class="kicker mono"><span class="dot"></span>{{ t.latest }} · {{ t.markets_wrap if lead.section == 'markets' else t.deal_tracker }}</div>
+  <div class="kicker mono"><span class="dot"></span>{{ t.latest }} · {% if lead.section == 'markets' %}{{ t.markets_wrap }}{% elif lead.sector %}M&amp;A · {{ t['sec_' ~ lead.sector] }}{% else %}{{ t.deal_tracker }}{% endif %}</div>
   <a href="/{{ lang }}/{{ lead.section }}/{{ lead.slug }}/" class="lead-link">
     <h1>{{ lead.title }}</h1>
     <p class="dek">{{ lead.summary }}</p>
@@ -58,7 +58,7 @@
   <div class="cards">
     {% for a in latest %}
     <a class="card" href="/{{ lang }}/{{ a.section }}/{{ a.slug }}/">
-      <div class="kicker mono">{{ t.markets_wrap if a.section == 'markets' else t.deal_tracker }}</div>
+      <div class="kicker mono">{% if a.section == 'markets' %}{{ t.markets_wrap }}{% elif a.sector %}M&amp;A · {{ t['sec_' ~ a.sector] }}{% else %}{{ t.deal_tracker }}{% endif %}</div>
       <h3>{{ a.title }}</h3>
       <p>{{ a.summary }}</p>
       <div class="meta mono">{{ a.date|date(lang) }}</div>
