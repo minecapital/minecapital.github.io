@@ -1,7 +1,7 @@
 ---
 title: "Apollo and CPP Investments take Capital Power private at a C$21bn enterprise value"
 date: 2026-12-03
-author: "MINE CAPITAL"
+author: "MORGEN BRIEF"
 sector: energy
 summary: "A C$85-a-share offer, a 23% premium, for the 12 GW Canadian power producer. Data-centre power demand is the backdrop."
 tags: [Energy, Power, Take-private, Canada]

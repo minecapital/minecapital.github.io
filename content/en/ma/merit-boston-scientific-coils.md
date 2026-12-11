@@ -1,7 +1,7 @@
 ---
 title: "Merit Medical buys Boston Scientific's embolisation coils for $750m"
 date: 2026-12-07
-author: "MINE CAPITAL"
+author: "MORGEN BRIEF"
 sector: healthcare
 summary: "A sale that helps Boston Scientific clear antitrust review of its $14.5bn Penumbra takeover."
 tags: [Healthcare, Medtech, Carve-out, Antitrust]

@@ -1,7 +1,7 @@
 ---
 title: "Targa compra Kinetik por 13.300 millones: la mayor operación midstream en más de tres años"
 date: 2026-11-30
-author: "MINE CAPITAL"
+author: "MORGEN BRIEF"
 sector: energy
 summary: "El grupo de Houston aumenta un 25% su capacidad de procesamiento de gas en el Pérmico, apostando por el GNL y la demanda eléctrica de los centros de datos."
 tags: [Energía, Midstream, Pérmico, Gas]

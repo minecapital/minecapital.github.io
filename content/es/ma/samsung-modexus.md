@@ -1,7 +1,7 @@
 ---
 title: "Samsung compra Modexus (antigua Modine) por 14.500 millones: apuesta por la refrigeración de centros de datos"
 date: 2026-12-08
-author: "MINE CAPITAL"
+author: "MORGEN BRIEF"
 sector: industrial
 summary: "Es la mayor adquisición de la historia de Samsung y la mayor compra en el extranjero de una empresa coreana."
 tags: [Industria, Centros de datos, HVAC, Corea del Sur]

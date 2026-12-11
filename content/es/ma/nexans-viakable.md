@@ -1,7 +1,7 @@
 ---
 title: "Nexans compra Viakable por 4.400 millones de dólares y apuesta por Norteamérica"
 date: 2026-12-09
-author: "MINE CAPITAL"
+author: "MORGEN BRIEF"
 sector: industrial
 summary: "El grupo francés de cables adquiere el fabricante mexicano a Xignux en la mayor operación de su historia, pero la Bolsa la castiga."
 tags: [Industria, Cables, México, Estados Unidos]

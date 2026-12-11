@@ -1,7 +1,7 @@
 ---
 title: "BKV buys SM Energy's Eagle Ford assets for $2bn; shares slump"
 date: 2026-12-07
-author: "MINE CAPITAL"
+author: "MORGEN BRIEF"
 sector: energy
 summary: "A deal worth nearly twice the buyer's market value: BKV enters a third basin, SM exits South Texas and cuts debt."
 tags: [Energy, Oil & gas, Upstream, Texas]

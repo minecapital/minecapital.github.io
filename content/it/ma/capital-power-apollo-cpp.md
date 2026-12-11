@@ -1,7 +1,7 @@
 ---
 title: "Apollo e CPP Investments comprano Capital Power: C$21 miliardi di enterprise value"
 date: 2026-12-03
-author: "MINE CAPITAL"
+author: "MORGEN BRIEF"
 sector: energy
 summary: "Offerta da C$85 per azione, premio del 23%, per il produttore elettrico canadese da 12 GW. Dietro c'è la domanda di energia dei data center."
 tags: [Energy, Power, Take-private, Canada]

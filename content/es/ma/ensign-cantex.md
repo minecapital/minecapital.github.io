@@ -1,7 +1,7 @@
 ---
 title: "Ensign Group compra 38 residencias sanitarias en Texas a Cantex por 1.060 millones"
 date: 2026-12-09
-author: "MINE CAPITAL"
+author: "MORGEN BRIEF"
 sector: healthcare
 summary: "El operador californiano de cuidados postagudos compra inmuebles y gestión, y suma más de 4.500 camas."
 tags: [Salud, Residencias, Inmobiliario, Texas]

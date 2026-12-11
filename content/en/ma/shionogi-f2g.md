@@ -1,7 +1,7 @@
 ---
 title: "Shionogi buys UK biotech F2G for up to $1.55bn"
 date: 2026-12-01
-author: "MINE CAPITAL"
+author: "MORGEN BRIEF"
 sector: healthcare
 summary: "The Japanese group secures global rights to the antifungal olorofim after positive Phase 3 results."
 tags: [Healthcare, Pharma, Antifungals, Japan, UK]

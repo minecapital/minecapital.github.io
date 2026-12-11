@@ -1,7 +1,7 @@
 ---
 title: "Koç Holding rileva il 75% della tedesca Güntner, valutata €1,685 miliardi"
 date: 2026-12-07
-author: "MINE CAPITAL"
+author: "MORGEN BRIEF"
 sector: industrial
 summary: "Il conglomerato turco entra nel raffreddamento industriale e per data center; il venditore A-HEAT resta socio al 25%."
 tags: [Industrial, Raffreddamento, Germania, Turchia]

@@ -1,7 +1,7 @@
 ---
 title: "Koç Holding compra el 75% de la alemana Güntner, valorada en 1.685 millones de euros"
 date: 2026-12-07
-author: "MINE CAPITAL"
+author: "MORGEN BRIEF"
 sector: industrial
 summary: "El conglomerado turco entra en la refrigeración industrial y de centros de datos; el vendedor A-HEAT mantiene un 25%."
 tags: [Industria, Refrigeración, Alemania, Turquía]

@@ -1,7 +1,7 @@
 ---
 title: "Ensign Group compra 38 strutture sanitarie in Texas da Cantex per 1,06 miliardi"
 date: 2026-12-09
-author: "MINE CAPITAL"
+author: "MORGEN BRIEF"
 sector: healthcare
 summary: "L'operatore californiano di assistenza post-acuta acquista sia gli immobili sia la gestione, aggiungendo oltre 4.500 posti letto."
 tags: [Healthcare, RSA, Real estate, Texas]

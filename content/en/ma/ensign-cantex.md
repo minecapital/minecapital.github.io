@@ -1,7 +1,7 @@
 ---
 title: "Ensign Group buys 38 Texas nursing facilities from Cantex for $1.06bn"
 date: 2026-12-09
-author: "MINE CAPITAL"
+author: "MORGEN BRIEF"
 sector: healthcare
 summary: "The Californian post-acute operator buys both the real estate and the operations, adding more than 4,500 beds."
 tags: [Healthcare, Skilled nursing, Real estate, Texas]

@@ -1,9 +1,9 @@
 ---
-title: Chi è MINE CAPITAL
+title: Chi è MORGEN BRIEF
 summary: Chi siamo e cosa pubblichiamo.
 ---
 
-**MINE CAPITAL** è un progetto editoriale indipendente sui mercati finanziari e sull'M&A, scritto da studenti di finanza e giovani professionisti.
+**MORGEN BRIEF** è un progetto editoriale indipendente sui mercati finanziari e sull'M&A, scritto da studenti di finanza e giovani professionisti.
 
 ## Cosa pubblichiamo
 

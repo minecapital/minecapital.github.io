@@ -3,7 +3,7 @@ title: Quiénes somos
 summary: Quiénes somos y qué publicamos.
 ---
 
-**MINE CAPITAL** es un proyecto editorial independiente sobre mercados financieros y M&A, escrito por estudiantes de finanzas y jóvenes profesionales.
+**MORGEN BRIEF** es un proyecto editorial independiente sobre mercados financieros y M&A, escrito por estudiantes de finanzas y jóvenes profesionales.
 
 ## Qué publicamos
 

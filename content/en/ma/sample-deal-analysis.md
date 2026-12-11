@@ -1,7 +1,7 @@
 ---
 title: "Alpha Industrial bids €2.4bn for Beta Components (sample)"
 date: 2026-12-08
-author: Mine Capital
+author: Morgen Brief
 summary: Sample deal note showing the M&A layout — rationale, valuation, financing and what could go wrong. Companies are fictional.
 tags: [Industrials, Italy, Public-to-private]
 ---

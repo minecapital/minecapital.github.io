@@ -1,9 +1,9 @@
 ---
-title: About MINE CAPITAL
+title: About MORGEN BRIEF
 summary: Who we are and what we publish.
 ---
 
-**MINE CAPITAL** is an independent editorial project covering financial markets and M&A, written by finance students and young professionals.
+**MORGEN BRIEF** is an independent editorial project covering financial markets and M&A, written by finance students and young professionals.
 
 ## What we publish
 

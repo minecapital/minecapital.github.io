@@ -1,7 +1,7 @@
 ---
 title: "Core & Main compra Harrington Process Solutions a Bain Capital por 2.050 millones"
 date: 2026-12-03
-author: "MINE CAPITAL"
+author: "MORGEN BRIEF"
 sector: industrial
 summary: "El distribuidor estadounidense de productos para agua amplía su mercado un 50%, hacia industria, semiconductores y centros de datos."
 tags: [Industria, Distribución, Capital privado, Estados Unidos]

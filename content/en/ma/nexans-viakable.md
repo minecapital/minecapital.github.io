@@ -1,7 +1,7 @@
 ---
 title: "Nexans buys Viakable for $4.4bn in a North American electrification bet"
 date: 2026-12-09
-author: "MINE CAPITAL"
+author: "MORGEN BRIEF"
 sector: industrial
 summary: "The French cable maker buys the Mexican producer from Xignux in its largest deal ever, but the market is not convinced."
 tags: [Industrial, Cables, Mexico, United States]

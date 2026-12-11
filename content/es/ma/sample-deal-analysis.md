@@ -1,7 +1,7 @@
 ---
 title: "Alpha Industrial ofrece 2.400 M€ por Beta Components (ejemplo)"
 date: 2026-12-08
-author: Mine Capital
+author: Morgen Brief
 summary: Nota de ejemplo que muestra el formato M&A — lógica, valoración, financiación y riesgos. Las empresas son ficticias.
 tags: [Industria, Italia, Public-to-private]
 ---

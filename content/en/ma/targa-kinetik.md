@@ -1,7 +1,7 @@
 ---
 title: "Targa buys Kinetik for $13.3bn, the largest midstream deal in over three years"
 date: 2026-11-30
-author: "MINE CAPITAL"
+author: "MORGEN BRIEF"
 sector: energy
 summary: "The Houston group lifts its Permian gas-processing capacity by 25%, betting on LNG and data-centre power demand."
 tags: [Energy, Midstream, Permian, Gas]

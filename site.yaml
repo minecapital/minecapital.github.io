@@ -1,7 +1,7 @@
-# MINE CAPITAL — site configuration
+# MORGEN BRIEF — site configuration
 # Base URL of the published site (used for links, sitemap and SEO tags)
 base_url: "https://minecapital.github.io"
-name: "MINE CAPITAL"
+name: "MORGEN BRIEF"
 default_language: en
 show_sample_banner: true   # set to false once real articles replace the sample ones
 
@@ -16,7 +16,7 @@ languages:
     label: EN
     locale: en_GB
     tagline: "Markets & M&A, without the noise"
-    description: "MINE CAPITAL — independent commentary on financial markets and M&A deals."
+    description: "MORGEN BRIEF — independent commentary on financial markets and M&A deals."
     nav:
       home: Home
       about: About
@@ -48,7 +48,7 @@ languages:
       no_articles: No articles yet.
       filter_all: All
       sample: "Preview — sample content. Articles, figures and companies shown are placeholders."
-      disclaimer: "MINE CAPITAL is an independent editorial project. Content is for information only and does not constitute investment advice or an offer to buy or sell any financial instrument."
+      disclaimer: "MORGEN BRIEF is an independent editorial project. Content is for information only and does not constitute investment advice or an offer to buy or sell any financial instrument."
       back: Back
       menu: Menu
       edition: Edition
@@ -61,7 +61,7 @@ languages:
     label: IT
     locale: it_IT
     tagline: "Mercati e M&A, senza rumore"
-    description: "MINE CAPITAL — commenti indipendenti sui mercati finanziari e sulle operazioni di M&A."
+    description: "MORGEN BRIEF — commenti indipendenti sui mercati finanziari e sulle operazioni di M&A."
     nav:
       home: Home
       about: Chi siamo
@@ -93,7 +93,7 @@ languages:
       no_articles: Ancora nessun articolo.
       filter_all: Tutti
       sample: "Anteprima — contenuti di esempio. Articoli, cifre e società sono segnaposto."
-      disclaimer: "MINE CAPITAL è un progetto editoriale indipendente. I contenuti hanno scopo esclusivamente informativo e non costituiscono consulenza finanziaria né offerta di acquisto o vendita di strumenti finanziari."
+      disclaimer: "MORGEN BRIEF è un progetto editoriale indipendente. I contenuti hanno scopo esclusivamente informativo e non costituiscono consulenza finanziaria né offerta di acquisto o vendita di strumenti finanziari."
       back: Indietro
       menu: Menu
       edition: Edizione
@@ -106,7 +106,7 @@ languages:
     label: ES
     locale: es_ES
     tagline: "Mercados y M&A, sin ruido"
-    description: "MINE CAPITAL — análisis independiente de los mercados financieros y de las operaciones de M&A."
+    description: "MORGEN BRIEF — análisis independiente de los mercados financieros y de las operaciones de M&A."
     nav:
       home: Inicio
       about: Quiénes somos
@@ -138,7 +138,7 @@ languages:
       no_articles: Todavía no hay artículos.
       filter_all: Todos
       sample: "Vista previa — contenido de ejemplo. Artículos, cifras y empresas son marcadores de posición."
-      disclaimer: "MINE CAPITAL es un proyecto editorial independiente. El contenido es solo informativo y no constituye asesoramiento financiero ni una oferta de compra o venta de instrumentos financieros."
+      disclaimer: "MORGEN BRIEF es un proyecto editorial independiente. El contenido es solo informativo y no constituye asesoramiento financiero ni una oferta de compra o venta de instrumentos financieros."
       back: Volver
       menu: Menú
       edition: Edición

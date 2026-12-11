@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the MINE CAPITAL static site.
+"""Build the MORGEN BRIEF static site.
 
 Reads:   site.yaml, data/deals.yaml, content/<lang>/**/*.md, templates/, static/
 Writes:  _site/  (published to GitHub Pages by .github/workflows/deploy.yml)

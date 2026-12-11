@@ -1,4 +1,4 @@
-# MINE CAPITAL
+# MORGEN BRIEF
 
 Independent commentary on financial markets and M&A — **https://minecapital.github.io**
 

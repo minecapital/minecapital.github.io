@@ -1,7 +1,7 @@
 ---
 title: "Sanofi buys Insmed for $41bn, the largest pharma deal since 2023"
 date: 2026-11-24
-author: "MINE CAPITAL"
+author: "MORGEN BRIEF"
 sector: healthcare
 summary: "The French group pays $175 a share for two approved respiratory drugs as it prepares for Dupixent's future decline."
 tags: [Healthcare, Pharma, Respiratory, Mega-deal]

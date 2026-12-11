@@ -1,7 +1,7 @@
 ---
 title: "Merit Medical compra las espirales de embolización de Boston Scientific por 750 millones"
 date: 2026-12-07
-author: "MINE CAPITAL"
+author: "MORGEN BRIEF"
 sector: healthcare
 summary: "Una venta que ayuda a Boston Scientific a superar el control antimonopolio de su compra de Penumbra por 14.500 millones."
 tags: [Salud, Tecnología médica, Desinversión, Antimonopolio]

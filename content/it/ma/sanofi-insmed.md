@@ -1,7 +1,7 @@
 ---
 title: "Sanofi compra Insmed per 41 miliardi: il deal pharma più grande dal 2023"
 date: 2026-11-24
-author: "MINE CAPITAL"
+author: "MORGEN BRIEF"
 sector: healthcare
 summary: "Il gruppo francese paga $175 per azione per due farmaci respiratori già approvati e cerca di compensare il calo futuro di Dupixent."
 tags: [Healthcare, Pharma, Malattie respiratorie, Mega-deal]

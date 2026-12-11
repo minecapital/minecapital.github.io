@@ -1,7 +1,7 @@
 ---
 title: "Targa compra Kinetik per 13,3 miliardi: il più grande deal midstream da oltre tre anni"
 date: 2026-11-30
-author: "MINE CAPITAL"
+author: "MORGEN BRIEF"
 sector: energy
 summary: "Il gruppo di Houston aumenta del 25% la capacità di trattamento del gas nel Permian, puntando su GNL e domanda elettrica dei data center."
 tags: [Energy, Midstream, Permian, Gas]

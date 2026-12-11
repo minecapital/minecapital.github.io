@@ -1,7 +1,7 @@
 ---
 title: "Ovintiv compra CSV Midstream por 1.200 millones y se queda con sus plantas del Montney"
 date: 2026-12-07
-author: "MINE CAPITAL"
+author: "MORGEN BRIEF"
 sector: energy
 summary: "El productor estadounidense compra a Northleaf la infraestructura de tratamiento de gas que ya usaba para el 70% de sus volúmenes."
 tags: [Energía, Midstream, Gas, Canadá]

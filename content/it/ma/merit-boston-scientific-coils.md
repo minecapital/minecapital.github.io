@@ -1,7 +1,7 @@
 ---
 title: "Merit Medical rileva le spirali per embolizzazione di Boston Scientific per 750 milioni"
 date: 2026-12-07
-author: "MINE CAPITAL"
+author: "MORGEN BRIEF"
 sector: healthcare
 summary: "Una cessione che serve a Boston Scientific per far passare all'antitrust la maxi-acquisizione di Penumbra da 14,5 miliardi."
 tags: [Healthcare, Medtech, Carve-out, Antitrust]

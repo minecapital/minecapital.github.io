@@ -1,7 +1,7 @@
 ---
 title: "Bristol Myers Squibb buys Halia Therapeutics for $1.8bn"
 date: 2026-12-09
-author: "MINE CAPITAL"
+author: "MORGEN BRIEF"
 sector: healthcare
 summary: "With ofirnoflast, an oral drug for myelodysplastic syndromes, BMS strengthens its Reblozyl franchise in blood cancers."
 tags: [Healthcare, Biotech, Haematology, United States]

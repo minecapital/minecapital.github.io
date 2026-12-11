@@ -1,7 +1,7 @@
 ---
 title: "Safran sale al 70,1% di Theon a €47 per azione, poi OPA sul resto"
 date: 2026-12-03
-author: "MINE CAPITAL"
+author: "MORGEN BRIEF"
 sector: industrial
 summary: "Il gruppo francese della difesa compra il produttore greco-cipriota di visori notturni e termocamere per creare un polo europeo dell'optronica."
 tags: [Industrial, Difesa, Francia, Grecia]

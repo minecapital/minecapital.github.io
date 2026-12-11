@@ -1,7 +1,7 @@
 ---
 title: "HSBC Asset Management rileva 4 GW di progetti rinnovabili di ib vogt in Australia"
 date: 2026-12-01
-author: "MINE CAPITAL"
+author: "MORGEN BRIEF"
 sector: energy
 summary: "Nasce Vantura Energy, nuova piattaforma di sviluppo solare e accumulo in New South Wales, Victoria e Tasmania."
 tags: [Energy, Rinnovabili, BESS, Australia]

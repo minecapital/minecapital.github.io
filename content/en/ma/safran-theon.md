@@ -1,7 +1,7 @@
 ---
 title: "Safran to buy 70.1% of Theon at €47 a share, then bid for the rest"
 date: 2026-12-03
-author: "MINE CAPITAL"
+author: "MORGEN BRIEF"
 sector: industrial
 summary: "The French defence group buys the Greek-Cypriot maker of night-vision and thermal-imaging gear to build a European optronics leader."
 tags: [Industrial, Defence, France, Greece]

@@ -1,7 +1,7 @@
 ---
 title: "HSBC Asset Management buys ib vogt's 4 GW Australian renewables pipeline"
 date: 2026-12-01
-author: "MINE CAPITAL"
+author: "MORGEN BRIEF"
 sector: energy
 summary: "The deal launches Vantura Energy, a new solar and storage developer across New South Wales, Victoria and Tasmania."
 tags: [Energy, Renewables, BESS, Australia]

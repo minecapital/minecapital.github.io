@@ -1,7 +1,7 @@
 ---
 title: "Shionogi compra la britannica F2G per fino a 1,55 miliardi di dollari"
 date: 2026-12-01
-author: "MINE CAPITAL"
+author: "MORGEN BRIEF"
 sector: healthcare
 summary: "Il gruppo giapponese si assicura i diritti globali sull'antifungino olorofim, dopo i risultati positivi di fase 3."
 tags: [Healthcare, Pharma, Antifungini, Giappone, Regno Unito]
