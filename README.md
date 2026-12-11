@@ -1,6 +1,6 @@
 # MORGEN BRIEF
 
-Independent commentary on financial markets and M&A — **https://minecapital.github.io**
+Independent commentary on financial markets and M&A — **https://morgen-brief.github.io**
 
 ## How to publish an article
 

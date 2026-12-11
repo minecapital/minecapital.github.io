@@ -1,6 +1,6 @@
 # MORGEN BRIEF — site configuration
 # Base URL of the published site (used for links, sitemap and SEO tags)
-base_url: "https://minecapital.github.io"
+base_url: "https://morgen-brief.github.io"
 name: "MORGEN BRIEF"
 default_language: en
 show_sample_banner: true   # set to false once real articles replace the sample ones
