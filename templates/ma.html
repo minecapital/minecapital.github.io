@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+{% block content %}
+<header class="page-head">
+  <div class="kicker mono"><span class="code">M&amp;A</span>{{ L.nav.ma }}</div>
+  <h1>{{ t.deal_tracker }}</h1>
+</header>
+
+<section class="panel">
+  <div class="filters mono" role="group" aria-label="{{ t.status }}">
+    <button class="on" data-filter="all">{{ t.filter_all }}</button>
+    <button data-filter="announced">{{ t.st_announced }}</button>
+    <button data-filter="pending">{{ t.st_pending }}</button>
+    <button data-filter="closed">{{ t.st_closed }}</button>
+  </div>
+  <div class="table-wrap">
+    <table class="deals sortable" id="deal-table">
+      <thead><tr>
+        <th data-sort="date">{{ t.date }}</th>
+        <th>{{ t.target }}</th>
+        <th>{{ t.acquirer }}</th>
+        <th>{{ t.sector }}</th>
+        <th>{{ t.region }}</th>
+        <th class="num">{{ t.value }}</th>
+        <th class="num">{{ t.multiple }}</th>
+        <th class="num">{{ t.premium }}</th>
+        <th>{{ t.advisors }}</th>
+        <th>{{ t.status }}</th>
+      </tr></thead>
+      <tbody>
+      {% for d in deals %}
+        <tr data-status="{{ d.status }}">
+          <td class="mono nowrap" data-v="{{ d.date }}">{{ d.date_fmt }}</td>
+          <td class="strong">{% if d.article_url %}<a href="{{ d.article_url }}">{{ d.target }}</a>{% else %}{{ d.target }}{% endif %}</td>
+          <td>{{ d.acquirer }}</td>
+          <td>{{ d.sector }}</td>
+          <td>{{ d.region }}</td>
+          <td class="num mono">{{ d.value }}</td>
+          <td class="num mono">{{ d.multiple }}</td>
+          <td class="num mono">{{ d.premium }}</td>
+          <td class="muted">{{ d.advisors }}</td>
+          <td><span class="status st-{{ d.status }}">{{ d.status_label }}</span></td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="panel">
+  <header class="panel-head"><h2><span class="code">ANLS</span>{{ t.analysis }}</h2></header>
+  {% if articles %}
+  <ol class="article-list">
+    {% for a in articles %}
+    <li><a href="/{{ lang }}/ma/{{ a.slug }}/">
+      <time class="mono">{{ a.date|date(lang) }}</time>
+      <div>
+        <h2>{{ a.title }}</h2>
+        <p>{{ a.summary }}</p>
+        <div class="meta mono">{{ t.by }} {{ a.author }} · {{ a.minutes }} {{ t.min_read }}{% for tag in a.tags %} · <span class="tag">{{ tag }}</span>{% endfor %}</div>
+      </div>
+    </a></li>
+    {% endfor %}
+  </ol>
+  {% else %}<p class="empty">{{ t.no_articles }}</p>{% endif %}
+</section>
+{% endblock %}

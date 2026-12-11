@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404 — {{ site.name }}</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<style>body{background:#000;color:#ddd;font:15px/1.6 "IBM Plex Mono",ui-monospace,monospace;display:grid;place-items:center;min-height:100vh;margin:0;text-align:center}h1{color:#ff9f1a;font-size:48px;margin:0}a{color:#ff9f1a;margin:0 .5em}</style>
+</head>
+<body>
+<div>
+  <h1>404</h1>
+  <p>Page not found · Pagina non trovata · Página no encontrada</p>
+  <p>{% for lg in langs %}<a href="/{{ lg }}/">{{ site.languages[lg].label }}</a>{% endfor %}</p>
+</div>
+</body>
+</html>

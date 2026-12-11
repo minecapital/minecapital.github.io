@@ -1,0 +1,80 @@
+# M&A Deal Tracker — one entry per deal, newest first is not required (the site sorts by date).
+# SAMPLE DATA: the companies below are fictional placeholders. Replace them with real deals.
+#
+# Fields:
+#   date:      announcement date (YYYY-MM-DD)
+#   acquirer / target: company names
+#   sector / region:   plain text, or {en: ..., it: ..., es: ...} to translate
+#   value:     enterprise value as text, e.g. "€2.4bn"
+#   multiple:  EV/EBITDA, e.g. "11.2x" (use "n.d." if not disclosed)
+#   premium:   offer premium, e.g. "28%" (or "—")
+#   advisors:  short text
+#   status:    announced | pending | closed
+#   article:   optional slug of an M&A article (content/<lang>/ma/<slug>.md)
+
+- date: 2026-12-08
+  acquirer: Alpha Industrial Group
+  target: Beta Components S.p.A.
+  sector: {en: Industrials, it: Industria, es: Industria}
+  region: {en: Italy, it: Italia, es: Italia}
+  value: "€2.4bn"
+  multiple: "11.2x"
+  premium: "28%"
+  advisors: "Bank A / Bank B"
+  status: announced
+  article: sample-deal-analysis
+
+- date: 2026-12-03
+  acquirer: Gamma Capital Partners
+  target: Delta Software AG
+  sector: {en: Technology, it: Tecnologia, es: Tecnología}
+  region: {en: Germany, it: Germania, es: Alemania}
+  value: "€1.1bn"
+  multiple: "18.5x"
+  premium: "35%"
+  advisors: "Bank C / Bank D"
+  status: pending
+
+- date: 2026-11-27
+  acquirer: Epsilon Energía S.A.
+  target: Zeta Renewables
+  sector: {en: Utilities, it: Utility, es: Servicios públicos}
+  region: {en: Spain, it: Spagna, es: España}
+  value: "€860m"
+  multiple: "9.4x"
+  premium: "—"
+  advisors: "Bank E / Bank F"
+  status: pending
+
+- date: 2026-11-19
+  acquirer: Eta Financial Holding
+  target: Theta Asset Management
+  sector: {en: Financials, it: Finanza, es: Finanzas}
+  region: {en: Switzerland, it: Svizzera, es: Suiza}
+  value: "CHF 640m"
+  multiple: "n.d."
+  premium: "—"
+  advisors: "Bank G / Bank H"
+  status: closed
+
+- date: 2026-11-12
+  acquirer: Iota Consumer Brands
+  target: Kappa Foods Ltda.
+  sector: {en: Consumer staples, it: Beni di consumo, es: Consumo básico}
+  region: {en: Brazil, it: Brasile, es: Brasil}
+  value: "$1.7bn"
+  multiple: "12.8x"
+  premium: "22%"
+  advisors: "Bank I / Bank J"
+  status: closed
+
+- date: 2026-11-04
+  acquirer: Lambda Healthcare plc
+  target: Mu Diagnostics
+  sector: {en: Healthcare, it: Sanità, es: Salud}
+  region: {en: United Kingdom, it: Regno Unito, es: Reino Unido}
+  value: "£950m"
+  multiple: "15.1x"
+  premium: "41%"
+  advisors: "Bank K / Bank L"
+  status: announced

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page_title }}</title>
+<meta name="description" content="{{ page_desc }}">
+<link rel="canonical" href="{{ base }}{{ path }}">
+{% for lg, p in alternates.items() %}<link rel="alternate" hreflang="{{ lg }}" href="{{ base }}{{ p }}">
+{% endfor %}<link rel="alternate" hreflang="x-default" href="{{ base }}{{ alternates[site.default_language] }}">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ page_title }}">
+<meta property="og:description" content="{{ page_desc }}">
+<meta property="og:url" content="{{ base }}{{ path }}">
+<meta property="og:locale" content="{{ L.locale }}">
+<meta property="og:type" content="{% block og_type %}website{% endblock %}">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <button class="menu-btn" aria-label="{{ t.menu }}" aria-expanded="false" aria-controls="sidebar">
+    <span></span><span></span><span></span>
+  </button>
+  <a class="brand" href="/{{ lang }}/"><span class="brand-mark"></span>MINE<span class="brand-thin">CAPITAL</span></a>
+  <span class="topbar-tag">{{ L.tagline }}</span>
+  <div class="topbar-right">
+    <time class="topbar-date mono">{{ today }}</time>
+    <nav class="lang" aria-label="Language">
+      {% for lg in langs %}<a href="{{ alternates[lg] }}" hreflang="{{ lg }}" lang="{{ lg }}"{% if lg == lang %} class="on" aria-current="true"{% endif %}>{{ site.languages[lg].label }}</a>{% endfor %}
+    </nav>
+  </div>
+</header>
+
+{% if site.show_sample_banner %}<div class="sample-banner mono">{{ t.sample }}</div>{% endif %}
+
+<div class="shell">
+  <aside class="sidebar" id="sidebar">
+    <nav class="side-nav">
+      <a href="/{{ lang }}/" class="{% if active == 'home' %}on{% endif %}"><span class="code">HOME</span><span class="lbl">{{ L.nav.home }}</span></a>
+      <a href="/{{ lang }}/about/" class="{% if active == 'about' %}on{% endif %}"><span class="code">ABT</span><span class="lbl">{{ L.nav.about }}</span></a>
+      <a href="/{{ lang }}/markets/" class="{% if active == 'markets' %}on{% endif %}"><span class="code">FM</span><span class="lbl">{{ L.nav.markets }}</span></a>
+      <a href="/{{ lang }}/ma/" class="{% if active == 'ma' %}on{% endif %}"><span class="code">M&amp;A</span><span class="lbl">{{ L.nav.ma }}</span></a>
+    </nav>
+    <div class="side-foot">
+      <p>{{ t.disclaimer }}</p>
+      <p class="mono">© {{ year }} {{ site.name }}</p>
+    </div>
+  </aside>
+  <div class="scrim" hidden></div>
+
+  <main id="main" class="main">
+    {% block content %}{% endblock %}
+    <footer class="footer">
+      <p>{{ t.disclaimer }}</p>
+      <p class="mono">© {{ year }} {{ site.name }} · minecapital.github.io</p>
+    </footer>
+  </main>
+</div>
+<script src="/static/js/main.js" defer></script>
+</body>
+</html>

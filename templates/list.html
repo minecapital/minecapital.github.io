@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<header class="page-head">
+  <div class="kicker mono"><span class="code">FM</span>{{ kicker }}</div>
+  <h1>{{ heading }}</h1>
+</header>
+{% if articles %}
+<ol class="article-list">
+  {% for a in articles %}
+  <li>
+    <a href="/{{ lang }}/{{ section }}/{{ a.slug }}/">
+      <time class="mono">{{ a.date|date(lang) }}</time>
+      <div>
+        <h2>{{ a.title }}</h2>
+        <p>{{ a.summary }}</p>
+        <div class="meta mono">{{ t.by }} {{ a.author }} · {{ a.minutes }} {{ t.min_read }}{% for tag in a.tags %} · <span class="tag">{{ tag }}</span>{% endfor %}</div>
+      </div>
+    </a>
+  </li>
+  {% endfor %}
+</ol>
+{% else %}<p class="empty">{{ t.no_articles }}</p>{% endif %}
+{% endblock %}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ site.name }}</title>
+<meta name="description" content="{{ site.languages[site.default_language].description }}">
+<link rel="canonical" href="{{ base }}/{{ site.default_language }}/">
+{% for lg in langs %}<link rel="alternate" hreflang="{{ lg }}" href="{{ base }}/{{ lg }}/">
+{% endfor %}<link rel="alternate" hreflang="x-default" href="{{ base }}/{{ site.default_language }}/">
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<script>
+  (function () {
+    var langs = {{ langs|tojson }}, def = {{ site.default_language|tojson }}, pick = def;
+    try {
+      var saved = localStorage.getItem("mc-lang");
+      var nav = (navigator.languages || [navigator.language || ""]).map(function (l) { return l.slice(0, 2).toLowerCase(); });
+      pick = langs.indexOf(saved) > -1 ? saved : (nav.filter(function (l) { return langs.indexOf(l) > -1; })[0] || def);
+    } catch (e) {}
+    location.replace("/" + pick + "/");
+  })();
+</script>
+<style>body{background:#000;color:#ddd;font:15px/1.5 system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0}a{color:#ff9f1a;margin:0 .5em}</style>
+</head>
+<body>
+<p><strong>{{ site.name }}</strong> — {% for lg in langs %}<a href="/{{ lg }}/">{{ site.languages[lg].label }}</a>{% endfor %}</p>
+</body>
+</html>

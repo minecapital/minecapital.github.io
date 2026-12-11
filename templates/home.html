@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+{% block content %}
+{% if lead %}
+<section class="lead">
+  <div class="kicker mono"><span class="dot"></span>{{ t.latest }} · {{ t.markets_wrap if lead.section == 'markets' else t.deal_tracker }}</div>
+  <a href="/{{ lang }}/{{ lead.section }}/{{ lead.slug }}/" class="lead-link">
+    <h1>{{ lead.title }}</h1>
+    <p class="dek">{{ lead.summary }}</p>
+  </a>
+  <div class="meta mono">{{ lead.date|date(lang) }} · {{ t.by }} {{ lead.author }} · {{ lead.minutes }} {{ t.min_read }}</div>
+</section>
+{% endif %}
+
+<div class="grid-2">
+  <section class="panel">
+    <header class="panel-head">
+      <h2><span class="code">FM</span>{{ t.markets_wrap }}</h2>
+      <a class="more mono" href="/{{ lang }}/markets/">{{ t.all_articles }} →</a>
+    </header>
+    {% if markets %}
+    <ol class="rows">
+      {% for a in markets %}
+      <li><a href="/{{ lang }}/markets/{{ a.slug }}/">
+        <time class="mono">{{ a.date|date(lang) }}</time>
+        <span class="row-title">{{ a.title }}</span>
+      </a></li>
+      {% endfor %}
+    </ol>
+    {% else %}<p class="empty">{{ t.no_articles }}</p>{% endif %}
+  </section>
+
+  <section class="panel">
+    <header class="panel-head">
+      <h2><span class="code">M&amp;A</span>{{ t.deal_tracker }}</h2>
+      <a class="more mono" href="/{{ lang }}/ma/">{{ t.full_tracker }} →</a>
+    </header>
+    <div class="table-wrap">
+      <table class="deals compact">
+        <thead><tr><th>{{ t.target }}</th><th>{{ t.acquirer }}</th><th class="num">{{ t.value }}</th><th>{{ t.status }}</th></tr></thead>
+        <tbody>
+        {% for d in deals %}
+          <tr>
+            <td>{% if d.article_url %}<a href="{{ d.article_url }}">{{ d.target }}</a>{% else %}{{ d.target }}{% endif %}<div class="sub mono">{{ d.date_fmt }} · {{ d.sector }}</div></td>
+            <td>{{ d.acquirer }}</td>
+            <td class="num mono">{{ d.value }}</td>
+            <td><span class="status st-{{ d.status }}">{{ d.status_label }}</span></td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </section>
+</div>
+
+{% if latest %}
+<section class="panel">
+  <header class="panel-head"><h2><span class="code">NEWS</span>{{ t.latest }}</h2></header>
+  <div class="cards">
+    {% for a in latest %}
+    <a class="card" href="/{{ lang }}/{{ a.section }}/{{ a.slug }}/">
+      <div class="kicker mono">{{ t.markets_wrap if a.section == 'markets' else t.deal_tracker }}</div>
+      <h3>{{ a.title }}</h3>
+      <p>{{ a.summary }}</p>
+      <div class="meta mono">{{ a.date|date(lang) }}</div>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+{% endblock %}
