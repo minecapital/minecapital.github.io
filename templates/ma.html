@@ -1,37 +1,76 @@
 {% extends "base.html" %}
 {% block content %}
 <header class="page-head">
-  <div class="kicker mono"><span class="code">M&amp;A</span>{{ L.nav.ma }}</div>
+  <div class="kicker mono"><span class="code">M&amp;A</span>{{ L.nav.ma }} · {{ t.scope }}</div>
   <h1>{{ t.ma_heading }}</h1>
 </header>
 
-{# Sector tabs: Industrial / Healthcare / Energy #}
+{% if dotms %}{% set m = dotms[0] %}
+{# Deal of the month — highlighted card #}
+<section class="dotm g-{{ m.sector }}" aria-labelledby="dotm-title">
+  <div class="dotm-head mono">
+    <span class="dotm-badge">★ {{ t.dotm }}</span>
+    <span class="dotm-month">{{ m.month_label }}</span>
+  </div>
+  <a class="dotm-link" href="/{{ lang }}/ma/{{ m.slug }}/"><h2 id="dotm-title">{{ m.title }}</h2></a>
+  {% if m.dotm_note %}<p class="dotm-note">{{ m.dotm_note }}</p>{% endif %}
+  <dl class="dotm-stats mono">
+    <div><dt>{{ t.value }}</dt><dd>{{ m.value }}</dd></div>
+    <div><dt>{{ t.sector }}</dt><dd>{{ m.sector_label }}</dd></div>
+    <div><dt>{{ t.region }}</dt><dd>{{ m.country }}</dd></div>
+    <div><dt>{{ t.date }}</dt><dd>{{ m.date|date(lang) }}</dd></div>
+  </dl>
+  <div class="dotm-foot">
+    <a class="btn mono" href="/{{ lang }}/ma/{{ m.slug }}/">{{ t.read_deal }} →</a>
+    {% if dotms|length > 1 %}
+    <span class="dotm-prev mono">{{ t.dotm_prev }}:
+      {% for p in dotms[1:] %}<a href="/{{ lang }}/ma/{{ p.slug }}/">{{ p.month_label }}</a>{% if not loop.last %} · {% endif %}{% endfor %}
+    </span>
+    {% endif %}
+  </div>
+</section>
+
+{# Pop-up: shown once per visit by main.js #}
+<div class="dotm-modal" id="dotm-modal" role="dialog" aria-modal="true" aria-labelledby="dotm-modal-title" hidden>
+  <div class="dotm-modal-box g-{{ m.sector }}">
+    <button class="dotm-close" type="button" aria-label="{{ t.close }}">×</button>
+    <div class="dotm-head mono"><span class="dotm-badge">★ {{ t.dotm }}</span><span class="dotm-month">{{ m.month_label }}</span></div>
+    <h2 id="dotm-modal-title">{{ m.title }}</h2>
+    <p class="dotm-modal-value mono">{{ m.value }} · {{ m.country }}</p>
+    {% if m.dotm_note %}<p class="dotm-note">{{ m.dotm_note }}</p>{% endif %}
+    <a class="btn mono" href="/{{ lang }}/ma/{{ m.slug }}/">{{ t.read_deal }} →</a>
+  </div>
+</div>
+{% endif %}
+
 {% set cur = None %}{% include "_sector_tiles.html" %}
 
-{# Latest 5 news per sector #}
-<div class="sector-grid">
-  {% for s in sectors %}
-  <section class="panel sector-panel g-{{ s.key }}" id="{{ s.key }}">
-    <header class="panel-head">
-      <h2><span class="code">{{ s.code }}</span>{{ s.label }}</h2>
-      <a class="more mono" href="{{ s.url }}">{{ t.all_articles }} →</a>
-    </header>
-    {% if s.articles %}
-    <ol class="rows">
-      {% for a in s.articles[:5] %}
-      <li><a href="/{{ lang }}/ma/{{ a.slug }}/">
+{# Week by week #}
+<section class="panel">
+  <header class="panel-head"><h2><span class="code">WK</span>{{ t.by_week }}</h2><span class="more mono">{{ weeks|length }} {{ t.weeks_word }}</span></header>
+  {% for w in weeks %}
+  <details class="week"{% if loop.index <= 3 %} open{% endif %}>
+    <summary>
+      <span class="week-num mono">{{ t.week_short }} {{ w.num }}</span>
+      <span class="week-range">{{ w.start }} – {{ w.end }} {{ w.year }}</span>
+      <span class="week-count mono">{{ w.articles|length }} deal</span>
+    </summary>
+    <ol class="week-rows">
+      {% for a in w.articles %}
+      <li class="g-{{ a.sector }}"><a href="/{{ lang }}/ma/{{ a.slug }}/">
         <time class="mono">{{ a.date|date(lang) }}</time>
-        <span class="row-title">{{ a.title }}</span>
+        <span class="code">{{ a.sector_code }}</span>
+        <span class="row-title">{% if a.dotm %}<span class="star" title="{{ t.dotm }}">★</span> {% endif %}{{ a.title }}</span>
+        <span class="row-val mono">{{ a.value }}</span>
       </a></li>
       {% endfor %}
     </ol>
-    {% else %}<p class="empty">{{ t.no_articles }}</p>{% endif %}
-  </section>
+  </details>
   {% endfor %}
-</div>
+</section>
 
 <section class="panel">
-  <header class="panel-head"><h2><span class="code">TRK</span>{{ t.deal_tracker }}</h2></header>
+  <header class="panel-head"><h2><span class="code">TRK</span>{{ t.deal_tracker }}</h2><span class="more mono">{{ deals|length }} deal</span></header>
   <div class="filters mono" role="group" aria-label="{{ t.sector }}" data-kind="group">
     <button class="on" data-filter="all">{{ t.filter_all }}</button>
     {% for s in sectors %}<button data-filter="{{ s.key }}">{{ s.label }}</button>{% endfor %}
@@ -52,11 +91,7 @@
     {% for a in articles %}
     <li><a href="/{{ lang }}/ma/{{ a.slug }}/">
       <time class="mono">{{ a.date|date(lang) }}</time>
-      <div>
-        <h2>{{ a.title }}</h2>
-        <p>{{ a.summary }}</p>
-        <div class="meta mono">{{ t.by }} {{ a.author }} · {{ a.minutes }} {{ t.min_read }}{% for tag in a.tags %} · <span class="tag">{{ tag }}</span>{% endfor %}</div>
-      </div>
+      <div><h2>{{ a.title }}</h2><p>{{ a.summary }}</p></div>
     </a></li>
     {% endfor %}
   </ol>

@@ -9,7 +9,6 @@
         <th class="num">{{ t.value }}</th>
         <th class="num">{{ t.multiple }}</th>
         <th class="num">{{ t.premium }}</th>
-        <th>{{ t.advisors }}</th>
         <th>{{ t.status }}</th>
       </tr></thead>
       <tbody>
@@ -23,7 +22,6 @@
           <td class="num mono">{{ d.value }}</td>
           <td class="num mono">{{ d.multiple }}</td>
           <td class="num mono">{{ d.premium }}</td>
-          <td class="muted">{{ d.advisors }}</td>
           <td><span class="status st-{{ d.status }}">{{ d.status_label }}</span></td>
         </tr>
       {% endfor %}
