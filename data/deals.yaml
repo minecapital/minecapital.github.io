@@ -1,284 +1,1779 @@
-# M&A Deal Tracker — one entry per deal (the site sorts by date).
-#
-# Fields:
-#   date:      announcement date (YYYY-MM-DD)
-#   acquirer / target: company names
-#   group:     industrial | healthcare | energy  (M&A sub-section, used by the sector filter)
-#   sector / region:   plain text, or {en: ..., it: ..., es: ...} to translate
-#   value:     enterprise value as text, e.g. "€2.4bn" ("n.d." if not disclosed)
-#   multiple:  EV/EBITDA, e.g. "11.2x" (use "n.d." if not disclosed)
-#   premium:   offer premium, e.g. "28%" (or "—")
-#   advisors:  short text
-#   status:    announced | pending | closed
-#   article:   optional slug of an M&A article (content/<lang>/ma/<slug>.md)
+# M&A Deal Tracker — generated with the articles (Sep–Dec 2026). One row per news item.
+# Scope: deals with a buyer or target in Europe, Switzerland or Latin America.
 
+- date: '2026-12-10'
+  acquirer: Constellation Oil Services
+  target:
+    it: Foresea
+    en: Foresea
+    es: Foresea
+  group: energy
+  sector:
+    it: Energy
+    en: Energy
+    es: Energía
+  region:
+    it: Brasile
+    en: Brazil
+    es: Brasil
+  value:
+    it: n.d.
+    en: n.d.
+    es: n.d.
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: constellation-foresea
+- date: '2026-12-09'
+  acquirer: Roche
+  target:
+    it: Progentos
+    en: Progentos
+    es: Progentos
+  group: healthcare
+  sector:
+    it: Healthcare
+    en: Healthcare
+    es: Salud
+  region:
+    it: Svizzera (acquirente)
+    en: Switzerland (buyer)
+    es: Suiza (comprador)
+  value:
+    it: $1,5 mld
+    en: $1.5bn
+    es: 1.500 M$
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: roche-progentos
+- date: '2026-12-09'
+  acquirer: PAI Partners
+  target:
+    it: Efor
+    en: Efor
+    es: Efor
+  group: healthcare
+  sector:
+    it: Healthcare
+    en: Healthcare
+    es: Salud
+  region:
+    it: Francia
+    en: France
+    es: Francia
+  value:
+    it: n.d.
+    en: n.d.
+    es: n.d.
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: pai-efor
 - date: '2026-12-09'
   acquirer: Nexans
-  target: Viakable
+  target:
+    it: Viakable
+    en: Viakable
+    es: Viakable
   group: industrial
   sector:
-    en: Industrial · Cables
-    it: Industrial · Cavi
-    es: Industria · Cables
+    it: Industrial
+    en: Industrial
+    es: Industria
   region:
-    en: Mexico / US
-    it: Messico / USA
-    es: México / EE. UU.
-  value: $4.4bn
+    it: Messico / Francia
+    en: Mexico / France
+    es: México / Francia
+  value:
+    it: $4,4 mld
+    en: $4.4bn
+    es: 4.400 M$
   multiple: ~11x
   premium: —
   advisors: n.d.
   status: announced
   article: nexans-viakable
-- date: '2026-12-09'
-  acquirer: Bristol Myers Squibb
-  target: Halia Therapeutics
-  group: healthcare
-  sector:
-    en: Healthcare · Biotech
-    it: Healthcare · Biotech
-    es: Salud · Biotecnología
-  region:
-    en: United States
-    it: Stati Uniti
-    es: Estados Unidos
-  value: $1.8bn + CVR
-  multiple: n.d.
-  premium: —
-  advisors: n.d.
-  status: announced
-  article: bms-halia
-- date: '2026-12-09'
-  acquirer: The Ensign Group
-  target: Cantex (38 facilities)
-  group: healthcare
-  sector:
-    en: Healthcare · Skilled nursing
-    it: Healthcare · RSA
-    es: Salud · Residencias
-  region:
-    en: Texas, US
-    it: Texas, USA
-    es: Texas, EE. UU.
-  value: $1.06bn
-  multiple: n.d.
-  premium: —
-  advisors: n.d.
-  status: announced
-  article: ensign-cantex
-- date: '2026-12-08'
-  acquirer: Samsung Electronics
-  target: Modexus Solutions
-  group: industrial
-  sector:
-    en: Industrial · Cooling
-    it: Industrial · Raffreddamento
-    es: Industria · Refrigeración
-  region:
-    en: US / South Korea
-    it: USA / Corea del Sud
-    es: EE. UU. / Corea del Sur
-  value: $14.5bn
-  multiple: n.d.
-  premium: ~31%
-  advisors: n.d.
-  status: announced
-  article: samsung-modexus
 - date: '2026-12-07'
   acquirer: Koç Holding
-  target: Güntner Group (75%)
+  target:
+    it: Güntner Group (75%)
+    en: Güntner Group (75%)
+    es: Güntner Group (75%)
   group: industrial
   sector:
-    en: Industrial · Cooling
-    it: Industrial · Raffreddamento
-    es: Industria · Refrigeración
+    it: Industrial
+    en: Industrial
+    es: Industria
   region:
-    en: Germany / Turkey
     it: Germania / Turchia
+    en: Germany / Turkey
     es: Alemania / Turquía
-  value: €1.685bn (equity)
+  value:
+    it: €1,685 mld
+    en: €1.685bn
+    es: 1.685 M€
   multiple: n.d.
   premium: —
-  advisors: Hogan Lovells (legal, Koç)
+  advisors: n.d.
   status: announced
   article: koc-guntner
-- date: '2026-12-07'
-  acquirer: Merit Medical
-  target: Boston Scientific coil portfolio
-  group: healthcare
-  sector:
-    en: Healthcare · Medtech
-    it: Healthcare · Medtech
-    es: Salud · Tecnología médica
-  region:
-    en: United States
-    it: Stati Uniti
-    es: Estados Unidos
-  value: $750m
-  multiple: ~3.1x sales
-  premium: —
-  advisors: n.d.
-  status: announced
-  article: merit-boston-scientific-coils
-- date: '2026-12-07'
-  acquirer: Ovintiv
-  target: CSV Midstream Solutions
-  group: energy
-  sector:
-    en: Energy · Midstream
-    it: Energy · Midstream
-    es: Energía · Midstream
-  region:
-    en: Canada
-    it: Canada
-    es: Canadá
-  value: ~$1.2bn
-  multiple: n.d.
-  premium: —
-  advisors: n.d.
-  status: announced
-  article: ovintiv-csv-midstream
-- date: '2026-12-07'
-  acquirer: BKV Corporation
-  target: SM Energy (Eagle Ford assets)
-  group: energy
-  sector:
-    en: Energy · Upstream
-    it: Energy · Upstream
-    es: Energía · Upstream
-  region:
-    en: Texas, US
-    it: Texas, USA
-    es: Texas, EE. UU.
-  value: $2bn
-  multiple: n.d.
-  premium: —
-  advisors: Citi (bridge, BKV)
-  status: announced
-  article: bkv-sm-energy-eagle-ford
-- date: '2026-12-03'
-  acquirer: Core & Main
-  target: Harrington Process Solutions
+- date: '2026-12-04'
+  acquirer: Danfoss
+  target:
+    it: Alfagomma
+    en: Alfagomma
+    es: Alfagomma
   group: industrial
   sector:
-    en: Industrial · Distribution
-    it: Industrial · Distribuzione
-    es: Industria · Distribución
+    it: Industrial
+    en: Industrial
+    es: Industria
   region:
-    en: United States
-    it: Stati Uniti
-    es: Estados Unidos
-  value: $2.05bn
-  multiple: ~10.7x
+    it: Italia / Danimarca
+    en: Italy / Denmark
+    es: Italia / Dinamarca
+  value:
+    it: n.d.
+    en: n.d.
+    es: n.d.
+  multiple: n.d.
   premium: —
   advisors: n.d.
   status: announced
-  article: core-main-harrington
+  article: danfoss-alfagomma
 - date: '2026-12-03'
   acquirer: Safran
-  target: Theon International (70.1% + MTO)
+  target:
+    it: Theon International (70,1% + OPA)
+    en: Theon International (70.1% + MTO)
+    es: Theon International (70,1% + OPA)
   group: industrial
   sector:
-    en: Industrial · Defence
-    it: Industrial · Difesa
-    es: Industria · Defensa
+    it: Industrial
+    en: Industrial
+    es: Industria
   region:
-    en: France / Greece
-    it: Francia / Grecia
-    es: Francia / Grecia
-  value: ~€47/share
+    it: Grecia / Francia
+    en: Greece / France
+    es: Grecia / Francia
+  value:
+    it: ~€47/az.
+    en: ~€47/share
+    es: ~€47/acc.
   multiple: n.d.
-  premium: ~62%
+  premium: —
   advisors: n.d.
   status: announced
   article: safran-theon
-- date: '2026-12-03'
-  acquirer: Apollo Funds, CPP Investments
-  target: Capital Power
+- date: '2026-12-02'
+  acquirer: TotalEnergies
+  target:
+    it: Enerparc (asset)
+    en: Enerparc (assets)
+    es: Enerparc (activos)
   group: energy
   sector:
-    en: Energy · Power
-    it: Energy · Power
-    es: Energía · Electricidad
+    it: Energy
+    en: Energy
+    es: Energía
   region:
-    en: Canada / US
-    it: Canada / USA
-    es: Canadá / EE. UU.
-  value: ~C$21bn
+    it: Germania / Francia
+    en: Germany / France
+    es: Alemania / Francia
+  value:
+    it: n.d.
+    en: n.d.
+    es: n.d.
   multiple: n.d.
-  premium: 23%
+  premium: —
   advisors: n.d.
   status: announced
-  article: capital-power-apollo-cpp
+  article: totalenergies-enerparc
 - date: '2026-12-01'
-  acquirer: Shionogi
-  target: F2G
+  acquirer: Nordic Capital
+  target:
+    it: BWXT Medical
+    en: BWXT Medical
+    es: BWXT Medical
   group: healthcare
   sector:
-    en: Healthcare · Pharma
-    it: Healthcare · Pharma
-    es: Salud · Farmacéutica
+    it: Healthcare
+    en: Healthcare
+    es: Salud
   region:
-    en: UK / Japan
+    it: Svezia (acquirente)
+    en: Sweden (buyer)
+    es: Suecia (comprador)
+  value:
+    it: $800 mln
+    en: $800m
+    es: 800 M$
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: nordic-capital-bwxt-medical
+- date: '2026-12-01'
+  acquirer: Shionogi
+  target:
+    it: F2G
+    en: F2G
+    es: F2G
+  group: healthcare
+  sector:
+    it: Healthcare
+    en: Healthcare
+    es: Salud
+  region:
     it: Regno Unito / Giappone
+    en: UK / Japan
     es: Reino Unido / Japón
-  value: $0.8bn (up to $1.55bn)
+  value:
+    it: $0,8 mld (fino a $1,55 mld)
+    en: $0.8bn (up to $1.55bn)
+    es: 800 M$ (hasta 1.550 M$)
   multiple: n.d.
   premium: —
   advisors: n.d.
   status: announced
   article: shionogi-f2g
-- date: '2026-12-01'
-  acquirer: HSBC Asset Management
-  target: ib vogt Australia (>4 GW)
+- date: '2026-11-27'
+  acquirer: Thales
+  target:
+    it: Lumibird (51,6%)
+    en: Lumibird (51.6%)
+    es: Lumibird (51,6%)
+  group: industrial
+  sector:
+    it: Industrial
+    en: Industrial
+    es: Industria
+  region:
+    it: Francia
+    en: France
+    es: Francia
+  value:
+    it: $480 mln
+    en: $480m
+    es: 480 M$
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: thales-lumibird
+- date: '2026-11-26'
+  acquirer: Iberdrola
+  target:
+    it: Caruna
+    en: Caruna
+    es: Caruna
   group: energy
   sector:
-    en: Energy · Renewables
-    it: Energy · Rinnovabili
-    es: Energía · Renovables
+    it: Energy
+    en: Energy
+    es: Energía
   region:
-    en: Australia
-    it: Australia
-    es: Australia
-  value: n.d.
+    it: Finlandia / Spagna
+    en: Finland / Spain
+    es: Finlandia / España
+  value:
+    it: €5 mld
+    en: €5bn
+    es: 5.000 M€
   multiple: n.d.
   premium: —
   advisors: n.d.
   status: pending
-  article: hsbc-am-ib-vogt-australia
-- date: '2026-11-30'
-  acquirer: Targa Resources
-  target: Kinetik Holdings
-  group: energy
-  sector:
-    en: Energy · Midstream
-    it: Energy · Midstream
-    es: Energía · Midstream
-  region:
-    en: United States
-    it: Stati Uniti
-    es: Estados Unidos
-  value: ~$13.3bn
-  multiple: n.d.
-  premium: —
-  advisors: Latham / V&E (legal)
-  status: announced
-  article: targa-kinetik
+  article: iberdrola-caruna-approvals
 - date: '2026-11-24'
   acquirer: Sanofi
-  target: Insmed
+  target:
+    it: Insmed
+    en: Insmed
+    es: Insmed
   group: healthcare
   sector:
-    en: Healthcare · Pharma
-    it: Healthcare · Pharma
-    es: Salud · Farmacéutica
+    it: Healthcare
+    en: Healthcare
+    es: Salud
   region:
-    en: US / France
     it: USA / Francia
+    en: US / France
     es: EE. UU. / Francia
-  value: ~$41bn (equity)
+  value:
+    it: $41 mld
+    en: $41bn
+    es: 41.000 M$
   multiple: n.d.
-  premium: ~46%
+  premium: 46%
   advisors: n.d.
   status: announced
   article: sanofi-insmed
+- date: '2026-11-23'
+  acquirer: Vår Energi
+  target:
+    it: ConocoPhillips Norge
+    en: ConocoPhillips Norge
+    es: ConocoPhillips Norge
+  group: energy
+  sector:
+    it: Energy
+    en: Energy
+    es: Energía
+  region:
+    it: Norvegia / Regno Unito
+    en: Norway / UK
+    es: Noruega / Reino Unido
+  value:
+    it: $4,425 mld
+    en: $4.425bn
+    es: 4.425 M$
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: var-energi-conocophillips-norway
+- date: '2026-11-23'
+  acquirer: ABB
+  target:
+    it: Ziehl-Abegg
+    en: Ziehl-Abegg
+    es: Ziehl-Abegg
+  group: industrial
+  sector:
+    it: Industrial
+    en: Industrial
+    es: Industria
+  region:
+    it: Germania / Svizzera
+    en: Germany / Switzerland
+    es: Alemania / Suiza
+  value:
+    it: $2,65 mld
+    en: $2.65bn
+    es: 2.650 M$
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: abb-ziehl-abegg
+- date: '2026-11-19'
+  acquirer: Coor
+  target:
+    it: Insider Group
+    en: Insider Group
+    es: Insider Group
+  group: industrial
+  sector:
+    it: Industrial
+    en: Industrial
+    es: Industria
+  region:
+    it: Svezia
+    en: Sweden
+    es: Suecia
+  value:
+    it: $67 mln
+    en: $67m
+    es: 67 M$
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: coor-insider
+- date: '2026-11-18'
+  acquirer: Shionogi
+  target:
+    it: IntraBio
+    en: IntraBio
+    es: IntraBio
+  group: healthcare
+  sector:
+    it: Healthcare
+    en: Healthcare
+    es: Salud
+  region:
+    it: Regno Unito / Giappone
+    en: UK / Japan
+    es: Reino Unido / Japón
+  value:
+    it: $2 mld
+    en: $2bn
+    es: 2.000 M$
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: shionogi-intrabio
+- date: '2026-11-18'
+  acquirer: NEO NEXT+
+  target:
+    it: EnQuest (asset UK)
+    en: EnQuest (UK assets)
+    es: EnQuest (activos en Reino Unido)
+  group: energy
+  sector:
+    it: Energy
+    en: Energy
+    es: Energía
+  region:
+    it: Regno Unito
+    en: United Kingdom
+    es: Reino Unido
+  value:
+    it: $960 mln
+    en: $960m
+    es: 960 M$
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: neo-next-enquest-uk
+- date: '2026-11-17'
+  acquirer: ICEYE
+  target:
+    it: Avio
+    en: Avio
+    es: Avio
+  group: industrial
+  sector:
+    it: Industrial
+    en: Industrial
+    es: Industria
+  region:
+    it: Italia / Finlandia
+    en: Italy / Finland
+    es: Italia / Finlandia
+  value:
+    it: €2,05 mld
+    en: €2.05bn
+    es: 2.050 M€
+  multiple: n.d.
+  premium: 21%
+  advisors: n.d.
+  status: announced
+  article: iceye-avio
+- date: '2026-11-17'
+  acquirer: Gedeon Richter
+  target:
+    it: Mayne Pharma
+    en: Mayne Pharma
+    es: Mayne Pharma
+  group: healthcare
+  sector:
+    it: Healthcare
+    en: Healthcare
+    es: Salud
+  region:
+    it: Ungheria (acquirente)
+    en: Hungary (buyer)
+    es: Hungría (comprador)
+  value:
+    it: $430 mln
+    en: $430m
+    es: 430 M$
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: gedeon-richter-mayne-pharma
+- date: '2026-11-13'
+  acquirer: Enagás
+  target:
+    it: Teréga (quota)
+    en: Teréga (stake)
+    es: Teréga (participación)
+  group: energy
+  sector:
+    it: Energy
+    en: Energy
+    es: Energía
+  region:
+    it: Francia / Spagna
+    en: France / Spain
+    es: Francia / España
+  value:
+    it: $350 mln
+    en: $350m
+    es: 350 M$
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: enagas-terega
+- date: '2026-11-13'
+  acquirer: Italgas
+  target:
+    it: Floene Energias (22,5%)
+    en: Floene Energias (22.5%)
+    es: Floene Energias (22,5%)
+  group: energy
+  sector:
+    it: Energy
+    en: Energy
+    es: Energía
+  region:
+    it: Portogallo / Italia
+    en: Portugal / Italy
+    es: Portugal / Italia
+  value:
+    it: $140 mln
+    en: $140m
+    es: 140 M$
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: italgas-floene
+- date: '2026-11-11'
+  acquirer: Oaktree
+  target:
+    it: Guascor Energy
+    en: Guascor Energy
+    es: Guascor Energy
+  group: energy
+  sector:
+    it: Energy
+    en: Energy
+    es: Energía
+  region:
+    it: Spagna
+    en: Spain
+    es: España
+  value:
+    it: $85 mln
+    en: $85m
+    es: 85 M$
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: oaktree-guascor
+- date: '2026-11-10'
+  acquirer: Loxam
+  target:
+    it: Mills Locação
+    en: Mills Locação
+    es: Mills Locação
+  group: industrial
+  sector:
+    it: Industrial
+    en: Industrial
+    es: Industria
+  region:
+    it: Brasile / Francia
+    en: Brazil / France
+    es: Brasil / Francia
+  value:
+    it: $380 mln
+    en: $380m
+    es: 380 M$
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: loxam-mills
+- date: '2026-11-09'
+  acquirer: Morita
+  target:
+    it: Magirus
+    en: Magirus
+    es: Magirus
+  group: industrial
+  sector:
+    it: Industrial
+    en: Industrial
+    es: Industria
+  region:
+    it: Germania / Giappone
+    en: Germany / Japan
+    es: Alemania / Japón
+  value:
+    it: $72 mln
+    en: $72m
+    es: 72 M$
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: morita-magirus
+- date: '2026-11-05'
+  acquirer: ANI Pharmaceuticals
+  target:
+    it: Egetis Therapeutics
+    en: Egetis Therapeutics
+    es: Egetis Therapeutics
+  group: healthcare
+  sector:
+    it: Healthcare
+    en: Healthcare
+    es: Salud
+  region:
+    it: Svezia
+    en: Sweden
+    es: Suecia
+  value:
+    it: $540 mln
+    en: $540m
+    es: 540 M$
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: ani-egetis
+- date: '2026-11-05'
+  acquirer: Bekaert
+  target:
+    it: Dextra
+    en: Dextra
+    es: Dextra
+  group: industrial
+  sector:
+    it: Industrial
+    en: Industrial
+    es: Industria
+  region:
+    it: Belgio (acquirente)
+    en: Belgium (buyer)
+    es: Bélgica (comprador)
+  value:
+    it: $161 mln
+    en: $161m
+    es: 161 M$
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: bekaert-dextra
+- date: '2026-11-04'
+  acquirer: Ahlsell
+  target:
+    it: Meier Tobler
+    en: Meier Tobler
+    es: Meier Tobler
+  group: industrial
+  sector:
+    it: Industrial
+    en: Industrial
+    es: Industria
+  region:
+    it: Svizzera / Svezia
+    en: Switzerland / Sweden
+    es: Suiza / Suecia
+  value:
+    it: $600 mln
+    en: $600m
+    es: 600 M$
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: ahlsell-meier-tobler
+- date: '2026-11-02'
+  acquirer: CVC e GBL
+  target:
+    it: Recordati
+    en: Recordati
+    es: Recordati
+  group: healthcare
+  sector:
+    it: Healthcare
+    en: Healthcare
+    es: Salud
+  region:
+    it: Italia
+    en: Italy
+    es: Italia
+  value:
+    it: €6,9 mld
+    en: €6.9bn
+    es: 6.900 M€
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: closed
+  article: cvc-gbl-recordati-closing
+- date: '2026-11-02'
+  acquirer: Samsung Biologics
+  target:
+    it: PolyPeptide
+    en: PolyPeptide
+    es: PolyPeptide
+  group: healthcare
+  sector:
+    it: Healthcare
+    en: Healthcare
+    es: Salud
+  region:
+    it: Svizzera
+    en: Switzerland
+    es: Suiza
+  value:
+    it: CHF 1,46 mld
+    en: CHF 1.46bn
+    es: 1.460 M CHF
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: pending
+  article: samsung-biologics-polypeptide
+- date: '2026-10-30'
+  acquirer: Fortum
+  target:
+    it: Elmera Group
+    en: Elmera Group
+    es: Elmera Group
+  group: energy
+  sector:
+    it: Energy
+    en: Energy
+    es: Energía
+  region:
+    it: Norvegia / Finlandia
+    en: Norway / Finland
+    es: Noruega / Finlandia
+  value:
+    it: $520 mln
+    en: $520m
+    es: 520 M$
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: fortum-elmera
+- date: '2026-10-28'
+  acquirer: GE Vernova
+  target:
+    it: Trench Group
+    en: Trench Group
+    es: Trench Group
+  group: industrial
+  sector:
+    it: Industrial
+    en: Industrial
+    es: Industria
+  region:
+    it: Germania
+    en: Germany
+    es: Alemania
+  value:
+    it: $9 mld
+    en: $9bn
+    es: 9.000 M$
+  multiple: 13x 2028E
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: ge-vernova-trench
+- date: '2026-10-28'
+  acquirer: EDP Brasil
+  target:
+    it: EDP Renováveis Brasil
+    en: EDP Renováveis Brasil
+    es: EDP Renováveis Brasil
+  group: energy
+  sector:
+    it: Energy
+    en: Energy
+    es: Energía
+  region:
+    it: Brasile
+    en: Brazil
+    es: Brasil
+  value:
+    it: $1,1 mld
+    en: $1.1bn
+    es: 1.100 M$
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: edp-brasil-edpr-brasil
+- date: '2026-10-27'
+  acquirer: Ferring
+  target:
+    it: Gameto
+    en: Gameto
+    es: Gameto
+  group: healthcare
+  sector:
+    it: Healthcare
+    en: Healthcare
+    es: Salud
+  region:
+    it: Svizzera / USA
+    en: Switzerland / US
+    es: Suiza / EE. UU.
+  value:
+    it: $1,4 mld
+    en: $1.4bn
+    es: 1.400 M$
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: ferring-gameto
+- date: '2026-10-26'
+  acquirer: TA Associates
+  target:
+    it: Alloheim
+    en: Alloheim
+    es: Alloheim
+  group: healthcare
+  sector:
+    it: Healthcare
+    en: Healthcare
+    es: Salud
+  region:
+    it: Germania
+    en: Germany
+    es: Alemania
+  value:
+    it: n.d.
+    en: n.d.
+    es: n.d.
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: ta-alloheim
+- date: '2026-10-24'
+  acquirer: Masdar
+  target:
+    it: Lightsource bp (solare in Grecia)
+    en: Lightsource bp (Greek solar)
+    es: Lightsource bp (solar en Grecia)
+  group: energy
+  sector:
+    it: Energy
+    en: Energy
+    es: Energía
+  region:
+    it: Grecia
+    en: Greece
+    es: Grecia
+  value:
+    it: n.d.
+    en: n.d.
+    es: n.d.
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: masdar-lightsource-bp-greece
+- date: '2026-10-21'
+  acquirer: EQT
+  target:
+    it: QIAGEN
+    en: QIAGEN
+    es: QIAGEN
+  group: healthcare
+  sector:
+    it: Healthcare
+    en: Healthcare
+    es: Salud
+  region:
+    it: Paesi Bassi / Germania
+    en: Netherlands / Germany
+    es: Países Bajos / Alemania
+  value:
+    it: €10,8 mld
+    en: €10.8bn
+    es: 10.800 M€
+  multiple: n.d.
+  premium: 40%
+  advisors: n.d.
+  status: announced
+  article: eqt-qiagen
+- date: '2026-10-19'
+  acquirer: Prysmian
+  target:
+    it: Atkore
+    en: Atkore
+    es: Atkore
+  group: industrial
+  sector:
+    it: Industrial
+    en: Industrial
+    es: Industria
+  region:
+    it: USA / Italia
+    en: US / Italy
+    es: EE. UU. / Italia
+  value:
+    it: $3,8 mld
+    en: $3.8bn
+    es: 3.800 M$
+  multiple: n.d.
+  premium: 30%
+  advisors: n.d.
+  status: closed
+  article: prysmian-atkore-closing
+- date: '2026-10-19'
+  acquirer: Merck KGaA
+  target:
+    it: Silence Therapeutics
+    en: Silence Therapeutics
+    es: Silence Therapeutics
+  group: healthcare
+  sector:
+    it: Healthcare
+    en: Healthcare
+    es: Salud
+  region:
+    it: Regno Unito / Germania
+    en: UK / Germany
+    es: Reino Unido / Alemania
+  value:
+    it: $1,3 mld
+    en: $1.3bn
+    es: 1.300 M$
+  multiple: n.d.
+  premium: 130%
+  advisors: n.d.
+  status: announced
+  article: merck-kgaa-silence-therapeutics
+- date: '2026-10-19'
+  acquirer: Midea
+  target:
+    it: Esaote
+    en: Esaote
+    es: Esaote
+  group: healthcare
+  sector:
+    it: Healthcare
+    en: Healthcare
+    es: Salud
+  region:
+    it: Italia
+    en: Italy
+    es: Italia
+  value:
+    it: n.d.
+    en: n.d.
+    es: n.d.
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: midea-esaote
+- date: '2026-10-17'
+  acquirer: Heidelberg Materials e CRH
+  target:
+    it: NCC Industry
+    en: NCC Industry
+    es: NCC Industry
+  group: industrial
+  sector:
+    it: Industrial
+    en: Industrial
+    es: Industria
+  region:
+    it: Svezia
+    en: Sweden
+    es: Suecia
+  value:
+    it: $820 mln
+    en: $820m
+    es: 820 M$
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: heidelberg-crh-ncc-industry
+- date: '2026-10-16'
+  acquirer: Dolomiti Energia
+  target:
+    it: Retragas
+    en: Retragas
+    es: Retragas
+  group: energy
+  sector:
+    it: Energy
+    en: Energy
+    es: Energía
+  region:
+    it: Italia
+    en: Italy
+    es: Italia
+  value:
+    it: $73 mln
+    en: $73m
+    es: 73 M$
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: dolomiti-energia-retragas
+- date: '2026-10-15'
+  acquirer: Ambienta
+  target:
+    it: Energreen
+    en: Energreen
+    es: Energreen
+  group: industrial
+  sector:
+    it: Industrial
+    en: Industrial
+    es: Industria
+  region:
+    it: Italia
+    en: Italy
+    es: Italia
+  value:
+    it: n.d.
+    en: n.d.
+    es: n.d.
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: ambienta-energreen
+- date: '2026-10-14'
+  acquirer: Galderma
+  target:
+    it: ZO Skin Health
+    en: ZO Skin Health
+    es: ZO Skin Health
+  group: healthcare
+  sector:
+    it: Healthcare
+    en: Healthcare
+    es: Salud
+  region:
+    it: Svizzera / USA
+    en: Switzerland / US
+    es: Suiza / EE. UU.
+  value:
+    it: $1,5 mld
+    en: $1.5bn
+    es: 1.500 M$
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: galderma-zo-skin-health
+- date: '2026-10-14'
+  acquirer: YPF
+  target:
+    it: YPF Luz (24,99%)
+    en: YPF Luz (24.99%)
+    es: YPF Luz (24,99%)
+  group: energy
+  sector:
+    it: Energy
+    en: Energy
+    es: Energía
+  region:
+    it: Argentina
+    en: Argentina
+    es: Argentina
+  value:
+    it: $430 mln
+    en: $430m
+    es: 430 M$
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: ypf-ypf-luz
+- date: '2026-10-08'
+  acquirer: BAM
+  target:
+    it: A.Hak
+    en: A.Hak
+    es: A.Hak
+  group: industrial
+  sector:
+    it: Industrial
+    en: Industrial
+    es: Industria
+  region:
+    it: Paesi Bassi
+    en: Netherlands
+    es: Países Bajos
+  value:
+    it: $566 mln
+    en: $566m
+    es: 566 M$
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: bam-a-hak
+- date: '2026-10-08'
+  acquirer: EDF
+  target:
+    it: Five Estuaries (33,33%)
+    en: Five Estuaries (33.33%)
+    es: Five Estuaries (33,33%)
+  group: energy
+  sector:
+    it: Energy
+    en: Energy
+    es: Energía
+  region:
+    it: Regno Unito / Francia
+    en: UK / France
+    es: Reino Unido / Francia
+  value:
+    it: n.d.
+    en: n.d.
+    es: n.d.
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: edf-five-estuaries
+- date: '2026-10-07'
+  acquirer: Eurazeo
+  target:
+    it: MIYA Water
+    en: MIYA Water
+    es: MIYA Water
+  group: industrial
+  sector:
+    it: Industrial
+    en: Industrial
+    es: Industria
+  region:
+    it: Francia (acquirente)
+    en: France (buyer)
+    es: Francia (comprador)
+  value:
+    it: n.d.
+    en: n.d.
+    es: n.d.
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: eurazeo-miya-water
+- date: '2026-10-05'
+  acquirer: Schneider Electric
+  target:
+    it: PTC
+    en: PTC
+    es: PTC
+  group: industrial
+  sector:
+    it: Industrial
+    en: Industrial
+    es: Industria
+  region:
+    it: Francia / USA
+    en: France / US
+    es: Francia / EE. UU.
+  value:
+    it: $22,6 mld
+    en: $22.6bn
+    es: 22.600 M$
+  multiple: n.d.
+  premium: 42%
+  advisors: n.d.
+  status: announced
+  article: schneider-electric-ptc
+- date: '2026-10-05'
+  acquirer: Ithaca Energy
+  target:
+    it: Suncor (asset offshore UK)
+    en: Suncor (UK offshore assets)
+    es: Suncor (activos offshore en Reino Unido)
+  group: energy
+  sector:
+    it: Energy
+    en: Energy
+    es: Energía
+  region:
+    it: Regno Unito
+    en: United Kingdom
+    es: Reino Unido
+  value:
+    it: $860 mln
+    en: $860m
+    es: 860 M$
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: ithaca-suncor-uk
+- date: '2026-10-01'
+  acquirer: Fresenius Kabi
+  target:
+    it: mAbxience (45% residuo)
+    en: mAbxience (remaining 45%)
+    es: mAbxience (45% restante)
+  group: healthcare
+  sector:
+    it: Healthcare
+    en: Healthcare
+    es: Salud
+  region:
+    it: Spagna / Germania
+    en: Spain / Germany
+    es: España / Alemania
+  value:
+    it: n.d.
+    en: n.d.
+    es: n.d.
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: closed
+  article: fresenius-mabxience
+- date: '2026-10-01'
+  acquirer: Trasteel
+  target:
+    it: Magona (Piombino)
+    en: Magona (Piombino)
+    es: Magona (Piombino)
+  group: industrial
+  sector:
+    it: Industrial
+    en: Industrial
+    es: Industria
+  region:
+    it: Italia
+    en: Italy
+    es: Italia
+  value:
+    it: n.d.
+    en: n.d.
+    es: n.d.
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: trasteel-magona
+- date: '2026-09-30'
+  acquirer: Oxurion
+  target:
+    it: Eclevar (CRO medtech)
+    en: Eclevar (medtech CRO)
+    es: Eclevar (CRO medtech)
+  group: healthcare
+  sector:
+    it: Healthcare
+    en: Healthcare
+    es: Salud
+  region:
+    it: Francia / Belgio
+    en: France / Belgium
+    es: Francia / Bélgica
+  value:
+    it: n.d.
+    en: n.d.
+    es: n.d.
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: pending
+  article: oxurion-eclevar
+- date: '2026-09-30'
+  acquirer: Alight
+  target:
+    it: Soltech (pipeline solare 2 GW)
+    en: Soltech (2 GW solar pipeline)
+    es: Soltech (cartera solar de 2 GW)
+  group: energy
+  sector:
+    it: Energy
+    en: Energy
+    es: Energía
+  region:
+    it: Svezia
+    en: Sweden
+    es: Suecia
+  value:
+    it: n.d.
+    en: n.d.
+    es: n.d.
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: alight-soltech-sweden
+- date: '2026-09-25'
+  acquirer: Eaton
+  target:
+    it: COL Group
+    en: COL Group
+    es: COL Group
+  group: industrial
+  sector:
+    it: Industrial
+    en: Industrial
+    es: Industria
+  region:
+    it: Italia
+    en: Italy
+    es: Italia
+  value:
+    it: €810 mln
+    en: €810m
+    es: 810 M€
+  multiple: ~3.2x sales
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: eaton-col-group
+- date: '2026-09-25'
+  acquirer: Genel Energy
+  target:
+    it: Capricorn Energy
+    en: Capricorn Energy
+    es: Capricorn Energy
+  group: energy
+  sector:
+    it: Energy
+    en: Energy
+    es: Energía
+  region:
+    it: Regno Unito
+    en: United Kingdom
+    es: Reino Unido
+  value:
+    it: n.d.
+    en: n.d.
+    es: n.d.
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: genel-capricorn
+- date: '2026-09-22'
+  acquirer: PPC
+  target:
+    it: ABO Energy (piattaforme rinnovabili)
+    en: ABO Energy (renewables platforms)
+    es: ABO Energy (plataformas renovables)
+  group: energy
+  sector:
+    it: Energy
+    en: Energy
+    es: Energía
+  region:
+    it: Germania / Grecia
+    en: Germany / Greece
+    es: Alemania / Grecia
+  value:
+    it: n.d.
+    en: n.d.
+    es: n.d.
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: ppc-abo-energy
+- date: '2026-09-21'
+  acquirer: Telix Pharmaceuticals
+  target:
+    it: ITM Isotope Technologies Munich
+    en: ITM Isotope Technologies Munich
+    es: ITM Isotope Technologies Munich
+  group: healthcare
+  sector:
+    it: Healthcare
+    en: Healthcare
+    es: Salud
+  region:
+    it: Germania / Australia
+    en: Germany / Australia
+    es: Alemania / Australia
+  value:
+    it: fino a $2,35 mld
+    en: up to $2.35bn
+    es: hasta 2.350 M$
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: telix-itm
+- date: '2026-09-21'
+  acquirer: ESENTIA
+  target:
+    it: Energía Occidente de México
+    en: Energía Occidente de México
+    es: Energía Occidente de México
+  group: energy
+  sector:
+    it: Energy
+    en: Energy
+    es: Energía
+  region:
+    it: Messico
+    en: Mexico
+    es: México
+  value:
+    it: $400 mln
+    en: $400m
+    es: 400 M$
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: esentia-energia-occidente
+- date: '2026-09-18'
+  acquirer: Gülermak Renewables
+  target:
+    it: Powidz 2 (solare, 69 MW)
+    en: Powidz 2 (solar, 69 MW)
+    es: Powidz 2 (solar, 69 MW)
+  group: energy
+  sector:
+    it: Energy
+    en: Energy
+    es: Energía
+  region:
+    it: Polonia
+    en: Poland
+    es: Polonia
+  value:
+    it: n.d.
+    en: n.d.
+    es: n.d.
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: gulermak-powidz-2
+- date: '2026-09-17'
+  acquirer: EB Development
+  target:
+    it: Eurobio Scientific
+    en: Eurobio Scientific
+    es: Eurobio Scientific
+  group: healthcare
+  sector:
+    it: Healthcare
+    en: Healthcare
+    es: Salud
+  region:
+    it: Francia
+    en: France
+    es: Francia
+  value:
+    it: n.d.
+    en: n.d.
+    es: n.d.
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: eb-development-eurobio
+- date: '2026-09-15'
+  acquirer: Deutz
+  target:
+    it: FFG Flensburger Fahrzeugbau
+    en: FFG Flensburger Fahrzeugbau
+    es: FFG Flensburger Fahrzeugbau
+  group: industrial
+  sector:
+    it: Industrial
+    en: Industrial
+    es: Industria
+  region:
+    it: Germania
+    en: Germany
+    es: Alemania
+  value:
+    it: €1,6 mld
+    en: €1.6bn
+    es: 1.600 M€
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: deutz-ffg
+- date: '2026-09-15'
+  acquirer: NOVVA Group
+  target:
+    it: ABO Energy (portafoglio Argentina)
+    en: ABO Energy (Argentina portfolio)
+    es: ABO Energy (cartera en Argentina)
+  group: energy
+  sector:
+    it: Energy
+    en: Energy
+    es: Energía
+  region:
+    it: Argentina
+    en: Argentina
+    es: Argentina
+  value:
+    it: n.d.
+    en: n.d.
+    es: n.d.
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: novva-abo-energy-argentina
+- date: '2026-09-15'
+  acquirer: Puig
+  target:
+    it: Isdin (50% della famiglia Esteve)
+    en: Isdin (Esteve family's 50%)
+    es: Isdin (50% de la familia Esteve)
+  group: healthcare
+  sector:
+    it: Healthcare
+    en: Healthcare
+    es: Salud
+  region:
+    it: Spagna
+    en: Spain
+    es: España
+  value:
+    it: €1,2 mld
+    en: €1.2bn
+    es: 1.200 M€
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: puig-isdin
+- date: '2026-09-11'
+  acquirer: Kombiverkehr
+  target:
+    it: Combiberia
+    en: Combiberia
+    es: Combiberia
+  group: industrial
+  sector:
+    it: Industrial
+    en: Industrial
+    es: Industria
+  region:
+    it: Spagna / Germania
+    en: Spain / Germany
+    es: España / Alemania
+  value:
+    it: n.d.
+    en: n.d.
+    es: n.d.
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: kombiverkehr-combiberia
+- date: '2026-09-11'
+  acquirer: PLT Energia
+  target:
+    it: EDP Renewables Italia
+    en: EDP Renewables Italia
+    es: EDP Renewables Italia
+  group: energy
+  sector:
+    it: Energy
+    en: Energy
+    es: Energía
+  region:
+    it: Italia
+    en: Italy
+    es: Italia
+  value:
+    it: n.d.
+    en: n.d.
+    es: n.d.
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: plt-energia-edp-renewables-italia
+- date: '2026-09-10'
+  acquirer: Spie batignolles
+  target:
+    it: Braja-Vésigné
+    en: Braja-Vésigné
+    es: Braja-Vésigné
+  group: industrial
+  sector:
+    it: Industrial
+    en: Industrial
+    es: Industria
+  region:
+    it: Francia
+    en: France
+    es: Francia
+  value:
+    it: n.d.
+    en: n.d.
+    es: n.d.
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: spie-batignolles-braja-vesigne
+- date: '2026-09-10'
+  acquirer: Hygie31
+  target:
+    it: Navi Group (maggioranza)
+    en: Navi Group (majority)
+    es: Navi Group (mayoría)
+  group: healthcare
+  sector:
+    it: Healthcare
+    en: Healthcare
+    es: Salud
+  region:
+    it: Irlanda / Francia
+    en: Ireland / France
+    es: Irlanda / Francia
+  value:
+    it: '>€50 mln'
+    en: '>€50m'
+    es: '>50 M€'
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: hygie31-navi-group
+- date: '2026-09-07'
+  acquirer: Qualitas Energy
+  target:
+    it: Cero Generation
+    en: Cero Generation
+    es: Cero Generation
+  group: energy
+  sector:
+    it: Energy
+    en: Energy
+    es: Energía
+  region:
+    it: Regno Unito / Italia / Spagna
+    en: UK / Italy / Spain
+    es: Reino Unido / Italia / España
+  value:
+    it: n.d.
+    en: n.d.
+    es: n.d.
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: qualitas-cero-generation
+- date: '2026-09-05'
+  acquirer: Tulip UK Bidco (Toscafund, THCP, Ares)
+  target:
+    it: Spire Healthcare
+    en: Spire Healthcare
+    es: Spire Healthcare
+  group: healthcare
+  sector:
+    it: Healthcare
+    en: Healthcare
+    es: Salud
+  region:
+    it: Regno Unito
+    en: United Kingdom
+    es: Reino Unido
+  value:
+    it: £1,03 mld
+    en: £1.03bn
+    es: 1.030 M£
+  multiple: ~8.6x
+  premium: 66%
+  advisors: n.d.
+  status: announced
+  article: tulip-spire-healthcare
+- date: '2026-09-02'
+  acquirer: DNO
+  target:
+    it: Capricorn Energy
+    en: Capricorn Energy
+    es: Capricorn Energy
+  group: energy
+  sector:
+    it: Energy
+    en: Energy
+    es: Energía
+  region:
+    it: Regno Unito / Norvegia
+    en: UK / Norway
+    es: Reino Unido / Noruega
+  value:
+    it: $396 mln
+    en: $396m
+    es: 396 M$
+  multiple: n.d.
+  premium: 45%
+  advisors: n.d.
+  status: announced
+  article: dno-capricorn
+- date: '2026-09-02'
+  acquirer: HOCHTIEF
+  target:
+    it: Autmatec
+    en: Autmatec
+    es: Autmatec
+  group: industrial
+  sector:
+    it: Industrial
+    en: Industrial
+    es: Industria
+  region:
+    it: Germania
+    en: Germany
+    es: Alemania
+  value:
+    it: n.d.
+    en: n.d.
+    es: n.d.
+  multiple: n.d.
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: hochtief-autmatec
+- date: '2026-09-02'
+  acquirer: Gefran
+  target:
+    it: Novus
+    en: Novus
+    es: Novus
+  group: industrial
+  sector:
+    it: Industrial
+    en: Industrial
+    es: Industria
+  region:
+    it: Brasile / Italia
+    en: Brazil / Italy
+    es: Brasil / Italia
+  value:
+    it: €35,8 mln
+    en: €35.8m
+    es: 35,8 M€
+  multiple: ~10.5x
+  premium: —
+  advisors: n.d.
+  status: announced
+  article: gefran-novus
+- date: '2026-09-01'
+  acquirer: Veritas Capital
+  target:
+    it: Bodycote
+    en: Bodycote
+    es: Bodycote
+  group: industrial
+  sector:
+    it: Industrial
+    en: Industrial
+    es: Industria
+  region:
+    it: Regno Unito
+    en: United Kingdom
+    es: Reino Unido
+  value:
+    it: £1,85 mld
+    en: £1.85bn
+    es: 1.850 M£
+  multiple: n.d.
+  premium: 25%
+  advisors: n.d.
+  status: announced
+  article: veritas-bodycote
