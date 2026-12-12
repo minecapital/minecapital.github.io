@@ -15,7 +15,7 @@ languages:
   en:
     label: EN
     locale: en_GB
-    tagline: "Markets & M&A, without the noise"
+    tagline: "The morning brief on markets and M&A"
     description: "MORGEN BRIEF — independent commentary on financial markets and M&A deals."
     nav:
       home: Home
@@ -68,7 +68,7 @@ languages:
   it:
     label: IT
     locale: it_IT
-    tagline: "Mercati e M&A, senza rumore"
+    tagline: "Il brief del mattino su mercati e M&A"
     description: "MORGEN BRIEF — commenti indipendenti sui mercati finanziari e sulle operazioni di M&A."
     nav:
       home: Home
@@ -121,7 +121,7 @@ languages:
   es:
     label: ES
     locale: es_ES
-    tagline: "Mercados y M&A, sin ruido"
+    tagline: "El resumen matinal de mercados y M&A"
     description: "MORGEN BRIEF — análisis independiente de los mercados financieros y de las operaciones de M&A."
     nav:
       home: Inicio

@@ -25,7 +25,3 @@ Ci concentriamo su **Europa, Svizzera e America Latina**: seguiamo le operazioni
 ## Nota
 
 Le opinioni espresse sono personali e non rappresentano quelle dei rispettivi datori di lavoro. I contenuti hanno scopo informativo, si basano su fonti pubbliche e non costituiscono consulenza finanziaria.
-
-## Contatti
-
-Scrivici a *[la vostra email]* o trovaci su LinkedIn.

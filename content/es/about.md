@@ -25,7 +25,3 @@ Nos centramos en **Europa, Suiza y América Latina**: seguimos las operaciones e
 ## Nota
 
 Las opiniones son personales y no representan las de nuestros empleadores. El contenido es solo informativo, se basa en fuentes públicas y no constituye asesoramiento financiero.
-
-## Contacto
-
-Escríbenos a *[vuestro email]* o encuéntranos en LinkedIn.

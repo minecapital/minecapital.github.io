@@ -25,7 +25,3 @@ We focus on **Europe, Switzerland and Latin America**: we cover deals where the 
 ## Note
 
 The views expressed are personal and do not represent those of our employers. Content is for information only, based on public sources, and is not financial advice.
-
-## Contact
-
-Write to us at *[your email]* or find us on LinkedIn.
