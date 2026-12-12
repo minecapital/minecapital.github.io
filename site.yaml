@@ -3,7 +3,7 @@
 base_url: "https://morgen-brief.github.io"
 name: "MORGEN BRIEF"
 default_language: en
-show_sample_banner: true   # set to false once real articles replace the sample ones
+show_sample_banner: false   # set to false once real articles replace the sample ones
 
 # M&A sub-sections. Each M&A article picks one with `sector:` in its header.
 ma_sectors:
@@ -52,7 +52,15 @@ languages:
       back: Back
       menu: Menu
       edition: Edition
-      ma_heading: "M&A by sector"
+      ma_heading: "M&A, week by week"
+      scope: "Europe, Switzerland & Latin America"
+      dotm: "Deal of the month"
+      dotm_prev: "Previous months"
+      by_week: "Week by week"
+      weeks_word: "weeks"
+      week_short: "Week"
+      read_deal: "Read the deal"
+      close: "Close"
       sectors: "Sectors"
       sec_industrial: "Industrial"
       sec_healthcare: "Healthcare"
@@ -97,7 +105,15 @@ languages:
       back: Indietro
       menu: Menu
       edition: Edizione
-      ma_heading: "M&A per settore"
+      ma_heading: "M&A, settimana per settimana"
+      scope: "Europa, Svizzera e America Latina"
+      dotm: "Deal del mese"
+      dotm_prev: "Mesi precedenti"
+      by_week: "Settimana per settimana"
+      weeks_word: "settimane"
+      week_short: "Sett."
+      read_deal: "Leggi il deal"
+      close: "Chiudi"
       sectors: "Settori"
       sec_industrial: "Industrial"
       sec_healthcare: "Healthcare"
@@ -142,7 +158,15 @@ languages:
       back: Volver
       menu: Menú
       edition: Edición
-      ma_heading: "M&A por sector"
+      ma_heading: "M&A, semana a semana"
+      scope: "Europa, Suiza y América Latina"
+      dotm: "Operación del mes"
+      dotm_prev: "Meses anteriores"
+      by_week: "Semana a semana"
+      weeks_word: "semanas"
+      week_short: "Sem."
+      read_deal: "Leer la operación"
+      close: "Cerrar"
       sectors: "Sectores"
       sec_industrial: "Industria"
       sec_healthcare: "Salud"

@@ -43,6 +43,17 @@ def fmt_date(d, lang):
     return f"{d.day:02d} {MONTHS[lang][d.month - 1]} {d.year}"
 
 
+MONTHS_LONG = {
+    "en": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
+    "it": ["Gennaio", "Febbraio", "Marzo", "Aprile", "Maggio", "Giugno", "Luglio", "Agosto", "Settembre", "Ottobre", "Novembre", "Dicembre"],
+    "es": ["Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio", "Julio", "Agosto", "Septiembre", "Octubre", "Noviembre", "Diciembre"],
+}
+
+
+def fmt_short(d, lang):
+    return f"{d.day} {MONTHS[lang][d.month - 1]}"
+
+
 def localized(value, lang):
     if isinstance(value, dict):
         return value.get(lang) or next(iter(value.values()))
@@ -129,6 +140,8 @@ def main():
                 **d,
                 "date_fmt": fmt_date(d["date"], lang),
                 "sector": localized(d.get("sector"), lang),
+                "target": localized(d.get("target"), lang),
+                "value": localized(d.get("value"), lang),
                 "region": localized(d.get("region"), lang),
                 "status_label": L["t"].get(f"st_{d.get('status', 'announced')}", d.get("status")),
                 "article_url": f"/{lang}/ma/{d['article']}/" if d.get("article") else None,
@@ -150,6 +163,26 @@ def main():
             })
         other_ma = [a for a in c["ma"] if a.get("sector") not in sector_keys]
         sector_by_key = {x["key"]: x for x in sectors}
+
+        # Week-by-week M&A news (front matter `week: 2026-W50`)
+        by_week = {}
+        for a in c["ma"]:
+            if a.get("week"):
+                by_week.setdefault(str(a["week"]), []).append(a)
+        weeks = []
+        for wk in sorted(by_week, reverse=True):
+            y, w = wk.split("-W")
+            mon = dt.date.fromisocalendar(int(y), int(w), 1)
+            sun = mon + dt.timedelta(days=6)
+            weeks.append({"key": wk, "num": int(w), "start": fmt_short(mon, lang), "end": fmt_short(sun, lang),
+                          "year": sun.year, "articles": sorted(by_week[wk], key=lambda a: a["date"], reverse=True)})
+        # Deal of the month (front matter `dotm: true`), newest first
+        dotms = sorted([a for a in c["ma"] if a.get("dotm")], key=lambda a: a["date"], reverse=True)
+        for a in dotms:
+            a["month_label"] = f"{MONTHS_LONG[lang][a['date'].month - 1]} {a['date'].year}"
+        for a in c["ma"]:
+            a["sector_code"] = {x["key"]: x["code"] for x in sectors}.get(a.get("sector"), "M&A")
+            a["sector_label"] = sector_by_key[a["sector"]]["label"] if a.get("sector") in sector_by_key else ""
 
         common = dict(asset_v=asset_v, site=site, L=L, t=L["t"], lang=lang, langs=langs, base=base,
                       year=dt.date.today().year, today=fmt_date(dt.date.today(), lang),
@@ -187,7 +220,7 @@ def main():
         # M&A: deal tracker + analysis list
         render("ma.html", f"/{lang}/ma/", "ma", f"{L['t']['deal_tracker']} — {site['name']}",
                L["description"], alternates(lambda lg: f"/{lg}/ma/"),
-               deals=deals, articles=other_ma, sectors=sectors)
+               deals=deals, articles=other_ma, sectors=sectors, weeks=weeks, dotms=dotms)
 
         # M&A sector pages: /<lang>/ma/<sector>/
         for sec in sectors:
