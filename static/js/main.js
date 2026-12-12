@@ -13,6 +13,27 @@
   if (scrim) scrim.addEventListener("click", function () { toggle(false); });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") toggle(false); });
 
+  // Deal of the month pop-up: shown once per visit (session), closes on ×, backdrop or Esc
+  var modal = document.getElementById("dotm-modal");
+  if (modal) {
+    var key = "mb-dotm-seen";
+    var seen = false;
+    try { seen = sessionStorage.getItem(key) === "1"; } catch (e) {}
+    var closeModal = function () { modal.hidden = true; document.body.classList.remove("modal-open"); };
+    if (!seen) {
+      setTimeout(function () {
+        modal.hidden = false;
+        document.body.classList.add("modal-open");
+        var c = modal.querySelector(".dotm-close"); if (c) c.focus();
+      }, 700);
+      try { sessionStorage.setItem(key, "1"); } catch (e) {}
+    }
+    modal.addEventListener("click", function (e) {
+      if (e.target === modal || e.target.closest(".dotm-close")) closeModal();
+    });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !modal.hidden) closeModal(); });
+  }
+
   // Deal tracker: sector + status filters (combined)
   var table = document.getElementById("deal-table");
   if (!table) return;
